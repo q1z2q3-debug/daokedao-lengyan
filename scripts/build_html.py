@@ -27,6 +27,22 @@ src = re.sub(r"^## ((?:卷一[^\n]*|考辨附录[^\n]*|体例[^\n]*|目录)[^\n]
              r"### \1", src, flags=re.M)
 src = re.sub(r"^# (卷第[一二三四五六七八九十]+|后记|附录)", r"## \1", src, flags=re.M)
 src = src.replace("\nSPLIT\n", "\n\n---\n")
+
+# ---------- FIG 占位符替换（pandoc 前，避免注释被吞） ----------
+FIG_CAP = {
+    "qixin": ("图一　七处征心：七番退守，皆被勘破",
+              "看图要看：外圈七处是阿难一步步退守的位置，赭叉表示「无有是处」；中心推求识心了不可得，不是另立一处真心。"),
+    "budong": ("图二　见性不动：境动而性不动",
+               "看图要看：上排手开合、头摇动是境与根在动，下横贯带是见性；动的是境，不动的是性。"),
+}
+def _fig(m):
+    key = m.group(1)
+    svg = (ROOT / "scripts" / "fig" / f"{key}.svg").read_text(encoding="utf-8")
+    cap, note = FIG_CAP[key]
+    return ('<figure class="fig">%s<figcaption>%s<br><span>%s</span></figcaption></figure>'
+            % (svg, cap, note))
+src = re.sub(r"<!-- FIG:(\w+) -->", _fig, src)
+
 TMP.write_text(src, encoding="utf-8")
 
 # ---------- 2) pandoc ----------
@@ -168,7 +184,7 @@ __FAVICON__
     <div class="fsub">《大佛顶首楞严经》通释</div>
     <div class="frule"></div>
     <div class="fname">润　泽　著</div>
-    <div class="fmeta">底本　唐中天竺沙门般剌蜜帝译，房融笔受（CBETA T19n0945）<br>体例　十卷 · 每节六段 · 历代诸说小栏<br>范式　七处征心 · 十番显见 · 奢摩他三摩禅那<br>版本　v0.1.1 · 二〇二六年十二月</div>
+    <div class="fmeta">底本　唐中天竺沙门般剌蜜帝译，房融笔受（CBETA T19n0945）<br>体例　十卷 · 每节六段 · 历代诸说小栏<br>范式　七处征心 · 十番显见 · 奢摩他三摩禅那<br>版本　v0.1.2 · 二〇二六年十二月</div>
     <div class="fseal">楞</div>
   </div>
   <nav class="toc"><h4>目　录</h4><ol>__NAV__</ol></nav>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="560" fill="#FCFAF6"/>
+<text x="380" y="52" text-anchor="middle" font-size="24" letter-spacing="6" fill="#25211D">七处征心 · 七番皆破</text>
+<text x="380" y="78" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">阿难七番退守，佛一一勘破：心无定处，妄执无处可安</text>
+<line x1="380" y1="300" x2="380.0" y2="122.0" stroke="#DCD5C8" stroke-width="1.5"/>
+<line x1="380" y1="300" x2="519.2" y2="189.0" stroke="#DCD5C8" stroke-width="1.5"/>
+<line x1="380" y1="300" x2="553.5" y2="339.6" stroke="#DCD5C8" stroke-width="1.5"/>
+<line x1="380" y1="300" x2="457.2" y2="460.4" stroke="#DCD5C8" stroke-width="1.5"/>
+<line x1="380" y1="300" x2="302.8" y2="460.4" stroke="#DCD5C8" stroke-width="1.5"/>
+<line x1="380" y1="300" x2="206.5" y2="339.6" stroke="#DCD5C8" stroke-width="1.5"/>
+<line x1="380" y1="300" x2="240.8" y2="189.0" stroke="#DCD5C8" stroke-width="1.5"/>
+<circle cx="380" cy="300" r="86" fill="#FBF3EE" stroke="#994433" stroke-width="2"/>
+<text x="380" y="288" text-anchor="middle" font-size="18" fill="#994433">推求识心</text>
+<text x="380" y="316" text-anchor="middle" font-size="16" fill="#3B352F">了不可得</text>
+<circle cx="380.0" cy="122.0" r="46" fill="#fff" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="380.0" y="127.0" text-anchor="middle" font-size="14.5" fill="#3B352F">① 身内</text>
+<g stroke="#994433" stroke-width="2.4" stroke-linecap="round"><line x1="398.0" y1="86.0" x2="416.0" y2="104.0"/><line x1="416.0" y1="86.0" x2="398.0" y2="104.0"/></g>
+<circle cx="519.2" cy="189.0" r="46" fill="#fff" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="519.2" y="194.0" text-anchor="middle" font-size="14.5" fill="#3B352F">② 身外</text>
+<g stroke="#994433" stroke-width="2.4" stroke-linecap="round"><line x1="537.2" y1="153.0" x2="555.2" y2="171.0"/><line x1="555.2" y1="153.0" x2="537.2" y2="171.0"/></g>
+<circle cx="553.5" cy="339.6" r="46" fill="#fff" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="553.5" y="344.6" text-anchor="middle" font-size="14.5" fill="#3B352F">③ 潜根里</text>
+<g stroke="#994433" stroke-width="2.4" stroke-linecap="round"><line x1="571.5" y1="303.6" x2="589.5" y2="321.6"/><line x1="589.5" y1="303.6" x2="571.5" y2="321.6"/></g>
+<circle cx="457.2" cy="460.4" r="46" fill="#fff" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="457.2" y="465.4" text-anchor="middle" font-size="14.5" fill="#3B352F">④ 闭眼见内</text>
+<g stroke="#994433" stroke-width="2.4" stroke-linecap="round"><line x1="475.2" y1="424.4" x2="493.2" y2="442.4"/><line x1="493.2" y1="424.4" x2="475.2" y2="442.4"/></g>
+<circle cx="302.8" cy="460.4" r="46" fill="#fff" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="302.8" y="465.4" text-anchor="middle" font-size="14.5" fill="#3B352F">⑤ 随所合处</text>
+<g stroke="#994433" stroke-width="2.4" stroke-linecap="round"><line x1="320.8" y1="424.4" x2="338.8" y2="442.4"/><line x1="338.8" y1="424.4" x2="320.8" y2="442.4"/></g>
+<circle cx="206.5" cy="339.6" r="46" fill="#fff" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="206.5" y="344.6" text-anchor="middle" font-size="14.5" fill="#3B352F">⑥ 当在中间</text>
+<g stroke="#994433" stroke-width="2.4" stroke-linecap="round"><line x1="224.5" y1="303.6" x2="242.5" y2="321.6"/><line x1="242.5" y1="303.6" x2="224.5" y2="321.6"/></g>
+<circle cx="240.8" cy="189.0" r="46" fill="#fff" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="240.8" y="194.0" text-anchor="middle" font-size="14.5" fill="#3B352F">⑦ 一切无著</text>
+<g stroke="#994433" stroke-width="2.4" stroke-linecap="round"><line x1="258.8" y1="153.0" x2="276.8" y2="171.0"/><line x1="276.8" y1="153.0" x2="258.8" y2="171.0"/></g>
+<text x="380" y="528" text-anchor="middle" font-size="13" fill="#7C6D5C">破的是「心有固定方所、实自体性」之执，不是破见闻觉知之用</text>
+</svg>

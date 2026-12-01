@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="480" fill="#FCFAF6"/>
+<text x="380" y="52" text-anchor="middle" font-size="24" letter-spacing="6" fill="#25211D">见性不动</text>
+<text x="380" y="78" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">境有开合摇动，见性无舒卷、无摇动</text>
+<rect x="70" y="110" width="620" height="150" rx="10" fill="#fff" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="100" y="142" font-size="15" fill="#7C6D5C">境 · 根（动）</text>
+<g stroke="#7C6D5C" stroke-width="2.2" stroke-linecap="round" fill="none">
+<line x1="238" y1="190" x2="352" y2="190"/>
+<line x1="238" y1="190" x2="252" y2="182"/><line x1="238" y1="190" x2="252" y2="198"/>
+<line x1="352" y1="190" x2="338" y2="182"/><line x1="352" y1="190" x2="338" y2="198"/>
+</g>
+<text x="295" y="236" text-anchor="middle" font-size="15" fill="#3B352F">佛手开合　〈手有开有合〉</text>
+<g stroke="#7C6D5C" stroke-width="2.2" stroke-linecap="round" fill="none">
+<circle cx="560" cy="190" r="26" fill="none"/>
+<line x1="534" y1="190" x2="506" y2="190"/><line x1="506" y1="190" x2="518" y2="184"/><line x1="506" y1="190" x2="518" y2="196"/>
+<line x1="586" y1="190" x2="614" y2="190"/><line x1="614" y1="190" x2="602" y2="184"/><line x1="614" y1="190" x2="602" y2="196"/>
+</g>
+<text x="560" y="236" text-anchor="middle" font-size="15" fill="#3B352F">阿难头摇　〈头自动摇〉</text>
+<line x1="70" y1="300" x2="690" y2="300" stroke="#DCD5C8" stroke-dasharray="6 6"/>
+<rect x="70" y="330" width="620" height="96" rx="10" fill="#FBF3EE" stroke="#994433" stroke-width="2"/>
+<text x="380" y="372" text-anchor="middle" font-size="20" fill="#994433">见性　不动</text>
+<text x="380" y="404" text-anchor="middle" font-size="14.5" fill="#3B352F">手开合而见无舒卷　·　头摇动而见无所动</text>
+<text x="380" y="462" text-anchor="middle" font-size="13" fill="#7C6D5C">认动的身心境界为己，故自取流转；识取不动见性，方归寂常</text>
+</svg>

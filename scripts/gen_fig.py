@@ -1,0 +1,92 @@
+# -*- coding: utf-8 -*-
+"""卷一义理双图：Python 算几何，吐手写 SVG。中文由 SVG text 输出，不交生图模型。
+产出 scripts/fig/qixin.svg、scripts/fig/budong.svg。"""
+import math, pathlib
+
+OUT = pathlib.Path(__file__).resolve().parent / "fig"
+INK = "#25211D"; INK2 = "#3B352F"; OCHRE = "#994433"
+BROWN = "#7C6D5C"; LINE = "#DCD5C8"; PAPER2 = "#FCFAF6"
+SERIF = "'Noto Serif SC','Songti SC','Source Han Serif SC',serif"
+
+# ---------- 图一：七处征心 ----------
+def fig_qixin():
+    W, H = 760, 560
+    cx, cy, R = 380, 300, 178
+    nodes = ["① 身内", "② 身外", "③ 潜根里", "④ 闭眼见内",
+             "⑤ 随所合处", "⑥ 当在中间", "⑦ 一切无著"]
+    parts = []
+    parts.append(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" '
+                 f'font-family="{SERIF}" font-size="15" fill="{INK}">')
+    parts.append(f'<rect width="{W}" height="{H}" fill="{PAPER2}"/>')
+    # 标题
+    parts.append(f'<text x="380" y="52" text-anchor="middle" font-size="24" letter-spacing="6" '
+                 f'fill="{INK}">七处征心 · 七番皆破</text>')
+    parts.append(f'<text x="380" y="78" text-anchor="middle" font-size="13" letter-spacing="2" '
+                 f'fill="{BROWN}">阿难七番退守，佛一一勘破：心无定处，妄执无处可安</text>')
+    # 中心到节点连线
+    for i in range(7):
+        a = math.radians(-90 + i * 360 / 7)
+        x, y = cx + R * math.cos(a), cy + R * math.sin(a)
+        parts.append(f'<line x1="{cx}" y1="{cy}" x2="{x:.1f}" y2="{y:.1f}" '
+                     f'stroke="{LINE}" stroke-width="1.5"/>')
+    # 中心圆
+    parts.append(f'<circle cx="{cx}" cy="{cy}" r="86" fill="#FBF3EE" stroke="{OCHRE}" stroke-width="2"/>')
+    parts.append(f'<text x="{cx}" y="{cy-12}" text-anchor="middle" font-size="18" fill="{OCHRE}">推求识心</text>')
+    parts.append(f'<text x="{cx}" y="{cy+16}" text-anchor="middle" font-size="16" fill="{INK2}">了不可得</text>')
+    # 节点
+    for i, name in enumerate(nodes):
+        a = math.radians(-90 + i * 360 / 7)
+        x, y = cx + R * math.cos(a), cy + R * math.sin(a)
+        parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="46" fill="#fff" stroke="{LINE}" stroke-width="1.5"/>')
+        parts.append(f'<text x="{x:.1f}" y="{y+5:.1f}" text-anchor="middle" font-size="14.5" fill="{INK2}">{name}</text>')
+        # 赭叉（被破）：画在节点圆内右上角，避开标题与连线
+        ox, oy = x + 27, y - 27
+        s = 9
+        parts.append(f'<g stroke="{OCHRE}" stroke-width="2.4" stroke-linecap="round">'
+                     f'<line x1="{ox-s:.1f}" y1="{oy-s:.1f}" x2="{ox+s:.1f}" y2="{oy+s:.1f}"/>'
+                     f'<line x1="{ox+s:.1f}" y1="{oy-s:.1f}" x2="{ox-s:.1f}" y2="{oy+s:.1f}"/></g>')
+    # 底部注
+    parts.append(f'<text x="380" y="528" text-anchor="middle" font-size="13" fill="{BROWN}">'
+                 f'破的是「心有固定方所、实自体性」之执，不是破见闻觉知之用</text>')
+    parts.append('</svg>')
+    return "\n".join(parts)
+
+# ---------- 图二：见性不动 ----------
+def fig_budong():
+    W, H = 760, 480
+    parts = []
+    parts.append(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" '
+                 f'font-family="{SERIF}" font-size="15" fill="{INK}">')
+    parts.append(f'<rect width="{W}" height="{H}" fill="{PAPER2}"/>')
+    parts.append(f'<text x="380" y="52" text-anchor="middle" font-size="24" letter-spacing="6" fill="{INK}">见性不动</text>')
+    parts.append(f'<text x="380" y="78" text-anchor="middle" font-size="13" letter-spacing="2" fill="{BROWN}">境有开合摇动，见性无舒卷、无摇动</text>')
+    # 上：动相区
+    parts.append(f'<rect x="70" y="110" width="620" height="150" rx="10" fill="#fff" stroke="{LINE}" stroke-width="1.5"/>')
+    parts.append(f'<text x="100" y="142" font-size="15" fill="{BROWN}">境 · 根（动）</text>')
+    # 左：佛手开合（双向张弛箭头，左端朝左、右端朝右）
+    parts.append('<g stroke="%s" stroke-width="2.2" stroke-linecap="round" fill="none">' % BROWN)
+    parts.append('<line x1="238" y1="190" x2="352" y2="190"/>')
+    parts.append('<line x1="238" y1="190" x2="252" y2="182"/><line x1="238" y1="190" x2="252" y2="198"/>')
+    parts.append('<line x1="352" y1="190" x2="338" y2="182"/><line x1="352" y1="190" x2="338" y2="198"/>')
+    parts.append('</g>')
+    parts.append(f'<text x="295" y="236" text-anchor="middle" font-size="15" fill="{INK2}">佛手开合　〈手有开有合〉</text>')
+    # 右：头摇动（圆 + 左右水平箭头）
+    parts.append('<g stroke="%s" stroke-width="2.2" stroke-linecap="round" fill="none">' % BROWN)
+    parts.append('<circle cx="560" cy="190" r="26" fill="none"/>')
+    parts.append('<line x1="534" y1="190" x2="506" y2="190"/><line x1="506" y1="190" x2="518" y2="184"/><line x1="506" y1="190" x2="518" y2="196"/>')
+    parts.append('<line x1="586" y1="190" x2="614" y2="190"/><line x1="614" y1="190" x2="602" y2="184"/><line x1="614" y1="190" x2="602" y2="196"/>')
+    parts.append('</g>')
+    parts.append(f'<text x="560" y="236" text-anchor="middle" font-size="15" fill="{INK2}">阿难头摇　〈头自动摇〉</text>')
+    # 分隔
+    parts.append(f'<line x1="70" y1="300" x2="690" y2="300" stroke="{LINE}" stroke-dasharray="6 6"/>')
+    # 下：见性不动 横贯带
+    parts.append(f'<rect x="70" y="330" width="620" height="96" rx="10" fill="#FBF3EE" stroke="{OCHRE}" stroke-width="2"/>')
+    parts.append(f'<text x="380" y="372" text-anchor="middle" font-size="20" fill="{OCHRE}">见性　不动</text>')
+    parts.append(f'<text x="380" y="404" text-anchor="middle" font-size="14.5" fill="{INK2}">手开合而见无舒卷　·　头摇动而见无所动</text>')
+    parts.append(f'<text x="380" y="462" text-anchor="middle" font-size="13" fill="{BROWN}">认动的身心境界为己，故自取流转；识取不动见性，方归寂常</text>')
+    parts.append('</svg>')
+    return "\n".join(parts)
+
+(OUT / "qixin.svg").write_text(fig_qixin(), encoding="utf-8")
+(OUT / "budong.svg").write_text(fig_budong(), encoding="utf-8")
+print("ok", list(p.name for p in OUT.glob("*.svg")))
