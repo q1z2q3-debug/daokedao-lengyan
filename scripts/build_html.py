@@ -4,7 +4,7 @@
 输入：book/润泽说-道可道之楞严经·通释.md
 输出：book/楞严经·阅读版.html
 """
-import pathlib, re, subprocess, sys
+import pathlib, re, subprocess, sys, urllib.parse
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import daokedao_book as kit
 
@@ -49,8 +49,14 @@ def _fig(m):
     key = m.group(1)
     svg = (ROOT / "scripts" / "fig" / f"{key}.svg").read_text(encoding="utf-8")
     cap, note = FIG_CAP[key]
+    vb = re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', svg)
+    w, h = (float(vb.group(1)), float(vb.group(2))) if vb else (760, 588)
+    pad = h / w * 100
+    data = "data:image/svg+xml;utf8," + urllib.parse.quote(svg, safe="")
+    bg = ('<div class="fig-bg" style="padding-bottom:%.2f%%;'
+          'background-image:url(\'%s\')"></div>' % (pad, data))
     return ('<figure class="fig">%s<figcaption>%s<br><span>%s</span></figcaption></figure>'
-            % (svg, cap, note))
+            % (bg, cap, note))
 src = re.sub(r"<!-- FIG:(\w+) -->", _fig, src)
 
 TMP.write_text(src, encoding="utf-8")
@@ -160,6 +166,10 @@ table.t td{color:var(--ink2);}
 
 """
 CSS = CSS + kit.COVER_CSS + kit.FIG_CSS + """
+figure.fig .fig-bg{width:100%;background-size:100% 100%;background-repeat:no-repeat;
+  background-position:center;border:1px solid var(--line);background-color:var(--paper2);
+  box-shadow:0 1px 4px rgba(60,45,30,.08);}
+figure.fig svg{display:none;}
 """
 
 HTML = """<!DOCTYPE html>
