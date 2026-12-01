@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="480" fill="#FCFAF6"/>
+<text x="380" y="50" text-anchor="middle" font-size="24" letter-spacing="6" fill="#25211D">五阴主客 · 主明则客退</text>
+<text x="380" y="76" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">魔徒恃神力但为其客，破乱由心中五阴主人；主人若迷客得其便，觉悟无惑魔无奈何</text>
+
+<circle cx="380" cy="250" r="72" fill="#EFE7DB" stroke="#994433" stroke-width="2"/>
+<text x="380" y="244" text-anchor="middle" font-size="17" fill="#994433">五阴主人</text>
+<text x="380" y="272" text-anchor="middle" font-size="14">妙觉真心（主）</text>
+
+<g font-size="13" text-anchor="middle">
+<rect x="110" y="150" width="150" height="46" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/><text x="185" y="179">阴魔（自心所现）</text>
+<rect x="500" y="150" width="150" height="46" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/><text x="575" y="179">天魔（他化天界）</text>
+<rect x="110" y="304" width="150" height="46" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/><text x="185" y="333">鬼神（精怪附人）</text>
+<rect x="500" y="304" width="150" height="46" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/><text x="575" y="333">魑魅魍魉</text>
+</g>
+
+<line x1="260" y1="173" x2="312" y2="205" stroke="#7C6D5C" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="500" y1="173" x2="448" y2="205" stroke="#7C6D5C" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="260" y1="327" x2="312" y2="295" stroke="#7C6D5C" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="500" y1="327" x2="448" y2="295" stroke="#7C6D5C" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+<rect x="150" y="416" width="460" height="40" rx="9" fill="#FBF3EE" stroke="#994433" stroke-width="1.8"/>
+<text x="380" y="442" text-anchor="middle" font-size="14">主人迷 → 客得其便；当处禅那觉悟无惑 → 阴消入明，群邪自销殒</text>
+</svg>

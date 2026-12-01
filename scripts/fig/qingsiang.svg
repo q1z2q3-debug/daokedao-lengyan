@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 600" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="600" fill="#FCFAF6"/>
+<text x="380" y="46" text-anchor="middle" font-size="24" letter-spacing="6" fill="#25211D">情想分界 · 六道升沉</text>
+<text x="380" y="72" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">想多轻举飞升（外分），情多润湿沉坠（内分）；情想比例定升沉，非外配发配</text>
+
+<g font-size="14">
+<rect x="150" y="104" width="460" height="48" rx="9" fill="#FBF3EE" stroke="#994433" stroke-width="1.8"/>
+<text x="380" y="134" text-anchor="middle">纯想即飞 → 天上（兼福慧净愿，净土往生）</text>
+<rect x="150" y="166" width="460" height="44" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="380" y="193" text-anchor="middle">情少想多 → 飞仙 · 鬼王 · 夜叉 · 罗刹</text>
+<rect x="150" y="226" width="460" height="44" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="380" y="253" text-anchor="middle">情想均等 → 人间（想明斯聪，情幽斯钝）</text>
+<rect x="150" y="286" width="460" height="44" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="380" y="313" text-anchor="middle">情多想少 → 横生（毛群 · 羽族，畜生）</text>
+<rect x="150" y="346" width="460" height="44" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="380" y="373" text-anchor="middle">七情三想 → 饿鬼（火际受气猛火，常被焚烧）</text>
+<rect x="150" y="406" width="460" height="44" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="380" y="433" text-anchor="middle">九情一想 → 有间 · 无间地狱（风火二交过地）</text>
+<rect x="150" y="466" width="460" height="44" rx="9" fill="#EFE7DB" stroke="#994433" stroke-width="1.8"/>
+<text x="380" y="493" text-anchor="middle">纯情即沉 → 阿鼻狱（五逆十重更生十方阿鼻）</text>
+</g>
+
+<text x="110" y="130" text-anchor="middle" font-size="15" fill="#994433">想 ↑</text>
+<text x="110" y="150" text-anchor="middle" font-size="12" fill="#7C6D5C">轻举飞升</text>
+<text x="650" y="486" text-anchor="middle" font-size="15" fill="#994433">情 ↓</text>
+<text x="650" y="506" text-anchor="middle" font-size="12" fill="#7C6D5C">润湿沉坠</text>
+
+<rect x="150" y="540" width="460" height="40" rx="9" fill="#EFE7DB" stroke="#DCD5C8"/>
+<text x="380" y="566" text-anchor="middle" font-size="13" fill="#7C6D5C">临终死逆生顺二习相交，一生善恶顿现，自业自感</text>
+</svg>
