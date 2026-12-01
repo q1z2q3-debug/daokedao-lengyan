@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="470" fill="#FCFAF6"/>
+<text x="380" y="50" text-anchor="middle" font-size="24" letter-spacing="6">二种根本 · 真妄二门</text>
+<text x="380" y="76" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">不知二种根本而错乱修习，如煮沙欲成嘉馔，纵经尘劫终不能得</text>
+
+<rect x="70" y="112" width="290" height="240" rx="10" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="215" y="148" text-anchor="middle" font-size="17" fill="#994433">无始生死根本（妄）</text>
+<line x1="105" y1="164" x2="325" y2="164" stroke="#DCD5C8"/>
+<text x="215" y="196" text-anchor="middle" font-size="14">攀缘心：逐境分别、念念攀取前尘</text>
+<text x="215" y="232" text-anchor="middle" font-size="13" fill="#7C6D5C">认此妄心执为自性</text>
+<text x="215" y="266" text-anchor="middle" font-size="13" fill="#7C6D5C">认妄为真 → 枉入诸趣</text>
+<text x="215" y="306" text-anchor="middle" font-size="13" fill="#994433">错把生死根当作自己</text>
+
+<rect x="400" y="112" width="290" height="240" rx="10" fill="#F2F4EE" stroke="#DCD5C8"/>
+<text x="545" y="148" text-anchor="middle" font-size="17" fill="#5A7050">无始菩提涅槃元清净体（真）</text>
+<line x1="435" y1="164" x2="655" y2="164" stroke="#DCD5C8"/>
+<text x="545" y="196" text-anchor="middle" font-size="14">识精元明：能生诸缘</text>
+<text x="545" y="226" text-anchor="middle" font-size="14">却不为诸缘所遗没</text>
+<text x="545" y="266" text-anchor="middle" font-size="13" fill="#7C6D5C">本具明照之体，不在心外</text>
+<text x="545" y="306" text-anchor="middle" font-size="13" fill="#5A7050">菩提涅槃的本地风光</text>
+
+<rect x="70" y="384" width="620" height="48" rx="9" fill="#EFE7DB" stroke="#994433" stroke-width="1.8"/>
+<text x="380" y="414" text-anchor="middle" font-size="14">迷时攀缘即生死，悟时元明即涅槃 —— 二根本不在两处，只在迷悟之别</text>
+</svg>

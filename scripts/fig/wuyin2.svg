@@ -1,25 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
-<rect width="760" height="520" fill="#FCFAF6"/>
-<text x="380" y="50" text-anchor="middle" font-size="24" letter-spacing="6" fill="#25211D">五阴（五蕴）· 聚覆真性，其性即藏</text>
-<text x="380" y="76" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">阴即覆盖积聚；色受想行识五蕴虚妄无实自体，当体本如来藏妙真如性</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 620" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="620" fill="#FCFAF6"/>
+<text x="380" y="48" text-anchor="middle" font-size="24" letter-spacing="6">五阴各以妄想为本 · 五譬喻显妄无来处</text>
+<text x="380" y="74" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">佛一一以譬喻破五阴实有：非从外来，非从内出，妄现而无自体</text>
 
-<g font-size="14">
-<rect x="80" y="112" width="600" height="56" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
-<text x="110" y="146" font-size="16" fill="#994433">色</text><text x="220" y="146" fill="#7C6D5C">坚固妄想</text><text x="430" y="146">形色物质（身心相状）</text>
+<rect x="70" y="100" width="620" height="84" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="106" y="150" text-anchor="middle" font-size="17" fill="#994433">色阴</text>
+<line x1="150" y1="118" x2="150" y2="166" stroke="#DCD5C8"/>
+<text x="180" y="134" font-size="14">瞪目发劳 · 空中狂花</text>
+<text x="180" y="162" font-size="13" fill="#7C6D5C">狂花非从空来、非从目出，无故瞪目劳见</text>
 
-<rect x="80" y="180" width="600" height="56" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
-<text x="110" y="214" font-size="16" fill="#994433">受</text><text x="220" y="214" fill="#7C6D5C">虚明妄想</text><text x="430" y="214">领纳苦、乐、舍诸受</text>
+<rect x="70" y="196" width="620" height="84" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="106" y="246" text-anchor="middle" font-size="17" fill="#994433">受阴</text>
+<line x1="150" y1="214" x2="150" y2="262" stroke="#DCD5C8"/>
+<text x="180" y="230" font-size="14">二手掌空相摩 · 妄生涩滑冷热</text>
+<text x="180" y="258" font-size="13" fill="#7C6D5C">幻触不从空来、不从掌出，无故相摩妄现</text>
 
-<rect x="80" y="248" width="600" height="56" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
-<text x="110" y="282" font-size="16" fill="#994433">想</text><text x="220" y="282" fill="#7C6D5C">融通妄想</text><text x="430" y="282">取相分别、构画名言</text>
+<rect x="70" y="292" width="620" height="84" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="106" y="342" text-anchor="middle" font-size="17" fill="#994433">想阴</text>
+<line x1="150" y1="310" x2="150" y2="358" stroke="#DCD5C8"/>
+<text x="180" y="326" font-size="14">谈醋梅口中水出 · 思踏悬崖足心酸涩</text>
+<text x="180" y="354" font-size="13" fill="#7C6D5C">想不从梅生、非从口入，虚妄分别所成</text>
 
-<rect x="80" y="316" width="600" height="56" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
-<text x="110" y="350" font-size="16" fill="#994433">行</text><text x="220" y="350" fill="#7C6D5C">幽隐妄想</text><text x="430" y="350">造作迁流、业识相续</text>
+<rect x="70" y="388" width="620" height="84" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="106" y="438" text-anchor="middle" font-size="17" fill="#994433">行阴</text>
+<line x1="150" y1="406" x2="150" y2="454" stroke="#DCD5C8"/>
+<text x="180" y="422" font-size="14">瀑流波浪相续 · 前际后际不相逾越</text>
+<text x="180" y="450" font-size="13" fill="#7C6D5C">流性不因空生、不因水有，迁流妄想而已</text>
 
-<rect x="80" y="384" width="600" height="56" rx="9" fill="#FBF3EE" stroke="#994433" stroke-width="1.8"/>
-<text x="110" y="418" font-size="16" fill="#994433">识</text><text x="220" y="418" fill="#7C6D5C">罔象虚无妄想</text><text x="430" y="418">了别识知、统摄诸蕴</text>
-</g>
+<rect x="70" y="484" width="620" height="84" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="106" y="534" text-anchor="middle" font-size="17" fill="#994433">识阴</text>
+<line x1="150" y1="502" x2="150" y2="550" stroke="#DCD5C8"/>
+<text x="180" y="518" font-size="14">频伽瓶塞孔 · 满擎虚空远行饷他国</text>
+<text x="180" y="546" font-size="13" fill="#7C6D5C">瓶空非彼方来、非此方入，识了别无生灭来处</text>
 
-<rect x="80" y="460" width="600" height="40" rx="9" fill="#EFE7DB" stroke="#DCD5C8"/>
-<text x="380" y="486" text-anchor="middle" font-size="14">五阴虚妄称相，其性真为妙觉明体；非幻外另有一藏，是幻相之性即藏</text>
+<rect x="70" y="584" width="620" height="0" fill="none"/>
+<text x="380" y="596" text-anchor="middle" font-size="13" fill="#7C6D5C">五阴皆非从外、非从内；虚妄称相，其性真为妙觉明体，当体即如来藏</text>
 </svg>
