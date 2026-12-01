@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="480" fill="#FCFAF6"/>
+<text x="380" y="50" text-anchor="middle" font-size="24" letter-spacing="6" fill="#25211D">三乘果位 · 声闻 · 缘觉 · 菩萨</text>
+<text x="380" y="76" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">归元性无二，方便有多门；声闻缘觉合称二乘，菩萨乘为大乘</text>
+
+<g font-size="14" text-anchor="middle">
+<rect x="60" y="120" width="200" height="250" rx="10" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="160" y="158" font-size="17" fill="#994433">声闻乘</text>
+<text x="160" y="188" font-size="13" fill="#7C6D5C">果位：阿罗汉</text>
+<line x1="90" y1="206" x2="230" y2="206" stroke="#E4DDD0"/>
+<text x="160" y="236">观四谛</text>
+<text x="160" y="264" font-size="13" fill="#7C6D5C">苦 · 集 · 灭 · 道</text>
+<text x="160" y="304" font-size="13">闻佛声教悟道</text>
+<text x="160" y="332" font-size="13" fill="#7C6D5C">自了生死，偏于空</text>
+
+<rect x="280" y="120" width="200" height="250" rx="10" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="380" y="158" font-size="17" fill="#994433">缘觉乘</text>
+<text x="380" y="188" font-size="13" fill="#7C6D5C">果位：辟支佛</text>
+<line x1="310" y1="206" x2="450" y2="206" stroke="#E4DDD0"/>
+<text x="380" y="236">观十二因缘</text>
+<text x="380" y="264" font-size="13" fill="#7C6D5C">无明缘行 … 缘觉</text>
+<text x="380" y="304" font-size="13">无佛世观缘独悟</text>
+<text x="380" y="332" font-size="13" fill="#7C6D5C">独自觉悟，不待教</text>
+
+<rect x="500" y="120" width="200" height="250" rx="10" fill="#FBF3EE" stroke="#994433" stroke-width="1.8"/>
+<text x="600" y="158" font-size="17" fill="#994433">菩萨乘</text>
+<text x="600" y="188" font-size="13" fill="#7C6D5C">果位：菩萨 · 佛</text>
+<line x1="530" y1="206" x2="670" y2="206" stroke="#E4DDD0"/>
+<text x="600" y="236">修六度万行</text>
+<text x="600" y="264" font-size="13" fill="#7C6D5C">布施 · 持戒 · 忍辱 …</text>
+<text x="600" y="304" font-size="13">上求佛道，下化众生</text>
+<text x="600" y="332" font-size="13" fill="#7C6D5C">大乘，悲智双运</text>
+</g>
+
+<rect x="60" y="404" width="640" height="40" rx="9" fill="#EFE7DB" stroke="#DCD5C8"/>
+<text x="380" y="430" text-anchor="middle" font-size="14">三乘皆从一真如性出发，根机方便有别；究竟同归菩提</text>
+</svg>

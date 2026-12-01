@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="520" fill="#FCFAF6"/>
+<text x="380" y="50" text-anchor="middle" font-size="24" letter-spacing="6" fill="#25211D">五阴（五蕴）· 聚覆真性，其性即藏</text>
+<text x="380" y="76" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">阴即覆盖积聚；色受想行识五蕴虚妄无实自体，当体本如来藏妙真如性</text>
+
+<g font-size="14">
+<rect x="80" y="112" width="600" height="56" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="110" y="146" font-size="16" fill="#994433">色</text><text x="220" y="146" fill="#7C6D5C">坚固妄想</text><text x="430" y="146">形色物质（身心相状）</text>
+
+<rect x="80" y="180" width="600" height="56" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="110" y="214" font-size="16" fill="#994433">受</text><text x="220" y="214" fill="#7C6D5C">虚明妄想</text><text x="430" y="214">领纳苦、乐、舍诸受</text>
+
+<rect x="80" y="248" width="600" height="56" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="110" y="282" font-size="16" fill="#994433">想</text><text x="220" y="282" fill="#7C6D5C">融通妄想</text><text x="430" y="282">取相分别、构画名言</text>
+
+<rect x="80" y="316" width="600" height="56" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="110" y="350" font-size="16" fill="#994433">行</text><text x="220" y="350" fill="#7C6D5C">幽隐妄想</text><text x="430" y="350">造作迁流、业识相续</text>
+
+<rect x="80" y="384" width="600" height="56" rx="9" fill="#FBF3EE" stroke="#994433" stroke-width="1.8"/>
+<text x="110" y="418" font-size="16" fill="#994433">识</text><text x="220" y="418" fill="#7C6D5C">罔象虚无妄想</text><text x="430" y="418">了别识知、统摄诸蕴</text>
+</g>
+
+<rect x="80" y="460" width="600" height="40" rx="9" fill="#EFE7DB" stroke="#DCD5C8"/>
+<text x="380" y="486" text-anchor="middle" font-size="14">五阴虚妄称相，其性真为妙觉明体；非幻外另有一藏，是幻相之性即藏</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="480" fill="#FCFAF6"/>
+<text x="380" y="50" text-anchor="middle" font-size="24" letter-spacing="6" fill="#25211D">三渐次 · 除助因 · 刳正性 · 违现业</text>
+<text x="380" y="76" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">修证三摩地于本因乱想层层除灭；由外缘到正性到现业，如净器去毒蜜、灰香洗涤后贮甘露</text>
+
+<g font-size="14">
+<rect x="110" y="120" width="540" height="86" rx="10" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="140" y="156" font-size="16" fill="#994433">第一　除助因</text>
+<text x="330" y="156">永断五辛（外缘助因）</text>
+<text x="140" y="186" font-size="13" fill="#7C6D5C">五辛熟食发婬、生啖增恚；断辛则天仙亲近、福德不消</text>
+
+<rect x="110" y="230" width="540" height="86" rx="10" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="140" y="266" font-size="16" fill="#994433">第二　刳正性</text>
+<text x="330" y="266">严持戒律，永断婬心、不餐酒肉</text>
+<text x="140" y="296" font-size="13" fill="#7C6D5C">先声闻四弃八弃执身不动，后菩萨律仪执心不起；戒成则无相负累</text>
+
+<rect x="110" y="340" width="540" height="86" rx="10" fill="#EFE7DB" stroke="#994433" stroke-width="1.8"/>
+<text x="140" y="376" font-size="16" fill="#994433">第三　违现业</text>
+<text x="330" y="376">不缘六尘，反流全一</text>
+<text x="140" y="406" font-size="13" fill="#7C6D5C">尘既不缘根无所偶，六用不行，身心快然妙圆平等，即获无生法忍</text>
+</g>
+
+<line x1="380" y1="206" x2="380" y2="228" stroke="#994433" stroke-width="2" marker-end="url(#c)"/>
+<line x1="380" y1="316" x2="380" y2="338" stroke="#994433" stroke-width="2" marker-end="url(#c)"/>
+<defs><marker id="c" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#994433"/></marker></defs>
+</svg>
