@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="440" fill="#FCFAF6"/>
+<text x="380" y="50" text-anchor="middle" font-size="24" letter-spacing="6" fill="#25211D">二障 · 烦恼障 · 所知障</text>
+<text x="380" y="76" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">阿难为二障所缠，不知寂常心性；二障合缚，须修断除，方开道眼</text>
+
+<rect x="80" y="120" width="290" height="200" rx="10" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="225" y="156" text-anchor="middle" font-size="17" fill="#994433">烦恼障</text>
+<text x="225" y="196" text-anchor="middle" font-size="14">贪 · 瞋 · 痴等烦恼</text>
+<text x="225" y="236" text-anchor="middle" font-size="13" fill="#7C6D5C">障蔽解脱，令轮回受苦</text>
+<text x="225" y="272" text-anchor="middle" font-size="13" fill="#7C6D5C">障的是出离生死之果</text>
+
+<rect x="390" y="120" width="290" height="200" rx="10" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="535" y="156" text-anchor="middle" font-size="17" fill="#994433">所知障</text>
+<text x="535" y="196" text-anchor="middle" font-size="14">分别所知境的无明习气</text>
+<text x="535" y="236" text-anchor="middle" font-size="13" fill="#7C6D5C">障蔽一切种智，碍菩提</text>
+<text x="535" y="272" text-anchor="middle" font-size="13" fill="#7C6D5C">障的是圆满觉性之智</text>
+
+<rect x="80" y="352" width="600" height="44" rx="9" fill="#EFE7DB" stroke="#994433" stroke-width="1.8"/>
+<text x="380" y="380" text-anchor="middle" font-size="14">二障合缚 → 修证断除 → 发妙明心，开清净道眼，见寂常心性</text>
+</svg>
