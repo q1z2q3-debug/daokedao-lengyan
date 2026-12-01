@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 580" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="580" fill="#FCFAF6"/>
+<text x="380" y="46" text-anchor="middle" font-size="24" letter-spacing="6">二十五圆通 · 分门陈悟</text>
+<text x="380" y="72" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">根尘七大各随所契一门深入；门门归元，非择一弃余</text>
+
+<rect x="70" y="100" width="190" height="380" rx="10" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="165" y="134" text-anchor="middle" font-size="16" fill="#994433">六尘门</text>
+<line x1="95" y1="148" x2="235" y2="148" stroke="#DCD5C8"/>
+<text x="165" y="186" text-anchor="middle" font-size="14">声 · 憍陈那</text>
+<text x="165" y="226" text-anchor="middle" font-size="14">色 · 优波尼沙陀</text>
+<text x="165" y="266" text-anchor="middle" font-size="14">香 · 香严童子</text>
+<text x="165" y="306" text-anchor="middle" font-size="14">味 · 药王药上</text>
+<text x="165" y="346" text-anchor="middle" font-size="14">触 · 紫金光尼</text>
+<text x="165" y="386" text-anchor="middle" font-size="14">法 · 法尘诸圣</text>
+
+<rect x="285" y="100" width="190" height="380" rx="10" fill="#F2F4EE" stroke="#DCD5C8"/>
+<text x="380" y="134" text-anchor="middle" font-size="16" fill="#5A7050">根门</text>
+<line x1="310" y1="148" x2="450" y2="148" stroke="#DCD5C8"/>
+<text x="380" y="186" text-anchor="middle" font-size="14">眼 · 阿那律陀</text>
+<text x="380" y="226" text-anchor="middle" font-size="14">鼻 · 周利槃特迦</text>
+<text x="380" y="266" text-anchor="middle" font-size="14">舌 · 憍梵钵提</text>
+<text x="380" y="306" text-anchor="middle" font-size="14">身 · 毕陵伽婆蹉</text>
+<text x="380" y="346" text-anchor="middle" font-size="14">意 · 须菩提</text>
+<text x="380" y="386" text-anchor="middle" font-size="14">耳 · 观世音</text>
+
+<rect x="500" y="100" width="190" height="380" rx="10" fill="#EFE7DB" stroke="#DCD5C8"/>
+<text x="595" y="134" text-anchor="middle" font-size="16" fill="#7C6D5C">七大</text>
+<line x1="525" y1="148" x2="665" y2="148" stroke="#DCD5C8"/>
+<text x="595" y="186" text-anchor="middle" font-size="14">火 · 乌刍瑟摩</text>
+<text x="595" y="226" text-anchor="middle" font-size="14">地 · 持地菩萨</text>
+<text x="595" y="266" text-anchor="middle" font-size="14">水 · 月光童子</text>
+<text x="595" y="306" text-anchor="middle" font-size="14">风 · 琉璃光法王</text>
+<text x="595" y="346" text-anchor="middle" font-size="14">空 · 虚空藏</text>
+<text x="595" y="386" text-anchor="middle" font-size="14">识 · 弥勒菩萨</text>
+
+<rect x="70" y="504" width="620" height="48" rx="9" fill="#EFE7DB" stroke="#994433" stroke-width="1.8"/>
+<text x="380" y="534" text-anchor="middle" font-size="14">各就所契一门脱粘通脱；二十六门并列，归元性无二</text>
+</svg>

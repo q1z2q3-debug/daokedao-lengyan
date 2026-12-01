@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 580" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="580" fill="#FCFAF6"/>
+<text x="380" y="46" text-anchor="middle" font-size="24" letter-spacing="6">观音功德 · 三十二应 · 十四无畏 · 四不思议</text>
+<text x="380" y="72" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">皆从闻熏闻修金刚三昧无作妙力出，非别有神通</text>
+
+<rect x="70" y="100" width="190" height="380" rx="10" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="165" y="134" text-anchor="middle" font-size="16" fill="#994433">三十二应</text>
+<line x1="95" y1="148" x2="235" y2="148" stroke="#DCD5C8"/>
+<text x="165" y="188" text-anchor="middle" font-size="13">随类现身入诸国土</text>
+<text x="165" y="232" text-anchor="middle" font-size="13">佛身 · 缘觉 · 声闻</text>
+<text x="165" y="272" text-anchor="middle" font-size="13">梵王 · 帝释 · 天将</text>
+<text x="165" y="312" text-anchor="middle" font-size="13">人王 · 长者 · 居士</text>
+<text x="165" y="352" text-anchor="middle" font-size="13">宰官 · 婆罗门 · 僧尼</text>
+<text x="165" y="392" text-anchor="middle" font-size="13">童男童女 · 天龙夜叉</text>
+
+<rect x="285" y="100" width="190" height="380" rx="10" fill="#F2F4EE" stroke="#DCD5C8"/>
+<text x="380" y="134" text-anchor="middle" font-size="16" fill="#5A7050">十四无畏</text>
+<line x1="310" y1="148" x2="450" y2="148" stroke="#DCD5C8"/>
+<text x="380" y="188" text-anchor="middle" font-size="13">观其音声即得解脱</text>
+<text x="380" y="232" text-anchor="middle" font-size="13">火不能烧 · 水不能溺</text>
+<text x="380" y="272" text-anchor="middle" font-size="13">鬼不能害 · 兵戈不割</text>
+<text x="380" y="312" text-anchor="middle" font-size="13">枷锁不著 · 贼不能劫</text>
+<text x="380" y="352" text-anchor="middle" font-size="13">离贪 · 离嗔 · 离痴</text>
+<text x="380" y="392" text-anchor="middle" font-size="13">求男求女 · 持名福等</text>
+
+<rect x="500" y="100" width="190" height="380" rx="10" fill="#EFE7DB" stroke="#DCD5C8"/>
+<text x="595" y="134" text-anchor="middle" font-size="16" fill="#7C6D5C">四不思议</text>
+<line x1="525" y1="148" x2="665" y2="148" stroke="#DCD5C8"/>
+<text x="595" y="188" text-anchor="middle" font-size="13">无作妙德 · 随愿而现</text>
+<text x="595" y="232" text-anchor="middle" font-size="13">现妙容 · 说无边神咒</text>
+<text x="595" y="272" text-anchor="middle" font-size="13">现形诵咒施无畏</text>
+<text x="595" y="312" text-anchor="middle" font-size="13">所游世界舍珍宝求哀</text>
+<text x="595" y="352" text-anchor="middle" font-size="13">求妻求子求三昧</text>
+<text x="595" y="392" text-anchor="middle" font-size="13">求长寿 · 乃至涅槃</text>
+
+<rect x="70" y="504" width="620" height="48" rx="9" fill="#EFE7DB" stroke="#994433" stroke-width="1.8"/>
+<text x="380" y="534" text-anchor="middle" font-size="14">圆通本根自然流露：应现、拔苦、满愿，不假作意安排</text>
+</svg>
