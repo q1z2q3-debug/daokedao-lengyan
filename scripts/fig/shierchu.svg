@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 530" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="530" fill="#FCFAF6"/>
+<text x="380" y="48" text-anchor="middle" font-size="24" letter-spacing="6" fill="#25211D">十二处本如来藏 · 根尘相对俱无处所</text>
+<text x="380" y="74" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">六根门与六尘境相待假立；谁生谁、谁来往，两相推破，二处虚妄，其性即藏</text>
+<text x="190" y="108" text-anchor="middle" font-size="16" fill="#994433">六根（根门）</text>
+<text x="570" y="108" text-anchor="middle" font-size="16" fill="#994433">六尘（外境）</text>
+<rect x="100" y="124" width="180" height="48" rx="8" fill="#FBF3EE" stroke="#DCD5C8"/>
+<rect x="480" y="124" width="180" height="48" rx="8" fill="#FBF3EE" stroke="#DCD5C8"/>
+<line x1="300" y1="148" x2="460" y2="148" stroke="#DCD5C8" stroke-dasharray="4 4"/>
+<text x="380" y="153" text-anchor="middle" fill="#994433">—</text>
+<text x="190" y="153" text-anchor="middle" font-size="16">眼根</text>
+<text x="570" y="153" text-anchor="middle" font-size="16">色尘</text>
+<rect x="100" y="182" width="180" height="48" rx="8" fill="#FBF3EE" stroke="#DCD5C8"/>
+<rect x="480" y="182" width="180" height="48" rx="8" fill="#FBF3EE" stroke="#DCD5C8"/>
+<line x1="300" y1="206" x2="460" y2="206" stroke="#DCD5C8" stroke-dasharray="4 4"/>
+<text x="380" y="211" text-anchor="middle" fill="#994433">—</text>
+<text x="190" y="211" text-anchor="middle" font-size="16">耳根</text>
+<text x="570" y="211" text-anchor="middle" font-size="16">声尘</text>
+<rect x="100" y="240" width="180" height="48" rx="8" fill="#FBF3EE" stroke="#DCD5C8"/>
+<rect x="480" y="240" width="180" height="48" rx="8" fill="#FBF3EE" stroke="#DCD5C8"/>
+<line x1="300" y1="264" x2="460" y2="264" stroke="#DCD5C8" stroke-dasharray="4 4"/>
+<text x="380" y="269" text-anchor="middle" fill="#994433">—</text>
+<text x="190" y="269" text-anchor="middle" font-size="16">鼻根</text>
+<text x="570" y="269" text-anchor="middle" font-size="16">香尘</text>
+<rect x="100" y="298" width="180" height="48" rx="8" fill="#FBF3EE" stroke="#DCD5C8"/>
+<rect x="480" y="298" width="180" height="48" rx="8" fill="#FBF3EE" stroke="#DCD5C8"/>
+<line x1="300" y1="322" x2="460" y2="322" stroke="#DCD5C8" stroke-dasharray="4 4"/>
+<text x="380" y="327" text-anchor="middle" fill="#994433">—</text>
+<text x="190" y="327" text-anchor="middle" font-size="16">舌根</text>
+<text x="570" y="327" text-anchor="middle" font-size="16">味尘</text>
+<rect x="100" y="356" width="180" height="48" rx="8" fill="#FBF3EE" stroke="#DCD5C8"/>
+<rect x="480" y="356" width="180" height="48" rx="8" fill="#FBF3EE" stroke="#DCD5C8"/>
+<line x1="300" y1="380" x2="460" y2="380" stroke="#DCD5C8" stroke-dasharray="4 4"/>
+<text x="380" y="385" text-anchor="middle" fill="#994433">—</text>
+<text x="190" y="385" text-anchor="middle" font-size="16">身根</text>
+<text x="570" y="385" text-anchor="middle" font-size="16">触尘</text>
+<rect x="100" y="414" width="180" height="48" rx="8" fill="#FBF3EE" stroke="#DCD5C8"/>
+<rect x="480" y="414" width="180" height="48" rx="8" fill="#FBF3EE" stroke="#DCD5C8"/>
+<line x1="300" y1="438" x2="460" y2="438" stroke="#DCD5C8" stroke-dasharray="4 4"/>
+<text x="380" y="443" text-anchor="middle" fill="#994433">—</text>
+<text x="190" y="443" text-anchor="middle" font-size="16">意根</text>
+<text x="570" y="443" text-anchor="middle" font-size="16">法尘</text>
+<rect x="60" y="490" width="640" height="40" rx="9" fill="#EFE7DB" stroke="#994433" stroke-width="1.8"/>
+<text x="380" y="515" text-anchor="middle" font-size="14">根尘相对而起，各无独立方所；相对假立，二处虚妄，其性即藏</text>
+</svg>

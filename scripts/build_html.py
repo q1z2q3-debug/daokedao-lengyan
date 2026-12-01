@@ -15,6 +15,22 @@ OUT = BOOK / "楞严经·阅读版.html"
 TMP = pathlib.Path("/tmp/lengyan_src.md")
 BODY_TMP = pathlib.Path("/tmp/lengyan_body.html")
 
+# ---------- 节号 / 卷次映射 ----------
+_CN = {'零':0,'一':1,'二':2,'三':3,'四':4,'五':5,'六':6,'七':7,'八':8,'九':9}
+def cn2num(s):
+    if '十' in s:
+        a,b = s.split('十')
+        return (_CN[a] if a else 1)*10 + (_CN[b] if b else 0)
+    return _CN[s]
+
+VOL_RANGES = [(1,9,'卷一'),(10,16,'卷二'),(17,21,'卷三'),(22,26,'卷四'),
+              (27,32,'卷五'),(33,36,'卷六'),(37,40,'卷七'),(41,46,'卷八'),
+              (47,52,'卷九'),(53,56,'卷十')]
+def vol_of(n):
+    for a,b,name in VOL_RANGES:
+        if a <= n <= b: return name
+    return ''
+
 src = MD.read_text(encoding="utf-8")
 
 # ---------- 1) 预处理 ----------
@@ -80,6 +96,10 @@ FIG_CAP = {
               "看图要看：声闻乘观四谛、果阿罗汉、自了生死；缘觉乘观十二因缘、果辟支佛、无佛世独悟；菩萨乘修六度万行、上求下化；声闻缘觉合称二乘，菩萨乘为大乘，归元性无二。"),
     "shibajie": ("图二十五　十八界：根尘识三处都无",
               "看图要看：左六根能取（取境之门）、中六尘所取（外境）、右六识了别；眼根色尘眼识……意根法尘意识，六支各相对合成一界。末行意根·法尘·意识即第六意识，依意根缘法尘；法尘是前五尘落谢留影，犹为分别影事。根尘识相待假立、三处都无，本非因缘非自然，其性即藏。"),
+    "liuru": ("六入本如来藏：因尘发用，离尘无体",
+              "看图要看：眼耳鼻舌身意六根，各对一对妄尘——眼对明暗、耳对动静、鼻对通塞、舌对甜苦淡、身对离合、意对寤寐生灭；因尘发起能缘之用，离尘毕竟无体。六入虚妄，非因缘非自然，其性即藏。与十二处、十八界成一组递进：由根到根尘，再到根尘识。"),
+    "shierchu": ("十二处本如来藏：根尘相对，俱无处所",
+              "看图要看：六根门（眼耳鼻舌身意）与六尘境（色声香味触法）两两相对成十二处；色与见、听与声、香与鼻、味与舌、触与身、法与意，谁生谁、谁来往，两相推破俱无处所。根尘相待假立，二处虚妄，其性即藏。"),
     "wuyin2": ("图二十六　五阴各以妄想为本：五譬喻显妄无来处",
               "看图要看：色瞪目狂花、受掌摩幻触、想醋梅出水、行瀑流相续、识频伽擎空；各喻五阴虚妄、无实来处，非从外非从内，当体即藏。与图七分工：图七讲灭尽次第，此图讲妄起譬喻。"),
     "sanjianci": ("图二十七　三渐次：除助因·刳正性·违现业",
@@ -133,6 +153,24 @@ def _fig(m):
             % (bg, cap, note))
 src = re.sub(r"<!-- FIG:(\w+) -->", _fig, src)
 
+# ---------- 名相词条检索索引（md 阶段按节归集） ----------
+sec_order, sec_title, sec_terms = [], {}, {}
+_cur = None
+for _line in src.split("\n"):
+    _mh = re.match(r"^## (第[一二三四五六七八九十]+节)\s*(.*)", _line)
+    if _mh:
+        _num = cn2num(_mh.group(1).replace("第", "").replace("节", ""))
+        _cur = _num
+        sec_order.append(_num)
+        sec_title[_num] = _mh.group(2).strip()
+        sec_terms.setdefault(_num, [])
+        continue
+    _mt = re.match(r"^- \*\*([^*]+)\*\*[:：]", _line)
+    if _mt and _cur is not None:
+        _term = _mt.group(1).strip()
+        if _term not in sec_terms[_cur]:
+            sec_terms[_cur].append(_term)
+
 TMP.write_text(src, encoding="utf-8")
 
 # ---------- 2) pandoc ----------
@@ -144,19 +182,43 @@ body = BODY_TMP.read_text(encoding="utf-8")
 body = re.sub(r"<h([23])\s*\n\s*", r"<h\1 ", body)
 
 heads = re.findall(r'<h2 id="([^"]+)"[^>]*>(.*?)</h2>', body, flags=re.S)
-nav_items = []
+sec_id = {}
+groups = {name: [] for _, _, name in VOL_RANGES}
+wide = []
 for hid, raw in heads:
     txt = re.sub(r"<[^>]+>", "", raw).strip()
     txt = re.sub(r"\s+", " ", txt)
     m = re.match(r"^(第[一二三四五六七八九十]+节)\s+(.+)$", txt)
     if m:
-        idx = m.group(1).replace("第", "").replace("节", "")
-        nav_items.append('<li><a href="#%s"><i>%s</i><span>%s</span></a></li>'
-                         % (hid, idx, m.group(2)))
+        num = cn2num(m.group(1).replace("第", "").replace("节", ""))
+        sec_id[num] = hid
+        groups[vol_of(num)].append((hid, m.group(1).replace("第", "").replace("节", ""), m.group(2)))
     elif txt.startswith(("卷", "后记", "附录", "考辨")):
-        nav_items.append('<li class="wide"><a href="#%s"><i>·</i><span>%s</span></a></li>'
-                         % (hid, txt))
-nav = "\n".join(nav_items)
+        wide.append((hid, txt))
+
+# 目录：按卷折叠（默认收起），卷末小结与附录单列
+_grp_html = []
+for a, b, name in VOL_RANGES:
+    items = groups[name]
+    if not items:
+        continue
+    lis = "\n".join('<li><a href="#%s"><i>%s</i><span>%s</span></a></li>' % it for it in items)
+    _grp_html.append('<details class="vol"><summary>%s<em>%d–%d</em></summary><ol>%s</ol></details>'
+                     % (name, a, b, lis))
+wide_html = "\n".join('<li class="wide"><a href="#%s"><i>·</i><span>%s</span></a></li>' % w for w in wide)
+nav = "\n".join(_grp_html) + ('\n<ol class="wide-list">%s</ol>' % wide_html if wide_html else "")
+
+# 名相检索索引
+import json
+_index, _seen = [], set()
+for num in sec_order:
+    for term in sec_terms.get(num, []):
+        k = (num, term)
+        if k in _seen:
+            continue
+        _seen.add(k)
+        _index.append({"t": term, "s": sec_title.get(num, ""), "href": "#" + sec_id.get(num, "")})
+INDEX_JSON = json.dumps(_index, ensure_ascii=False)
 
 def part(m):
     hid, txt = m.group(1), re.sub(r"<[^>]+>", "", m.group(2)).strip()
@@ -186,14 +248,40 @@ body{margin:0;background:var(--paper);color:var(--ink);
 
 .toc{background:var(--paper2);border:1px solid var(--line);padding:22px 24px;margin-bottom:52px;}
 .toc h4{margin:0 0 14px;font-size:13px;letter-spacing:.22em;color:var(--brown);font-weight:400;}
-.toc ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:2px 20px;}
+.toc ol{list-style:none;margin:0;padding:0;}
 .toc li a{display:flex;gap:9px;align-items:baseline;text-decoration:none;color:var(--ink);
   font-size:14px;padding:5px 0;border-bottom:1px dotted #E4DDD0;}
 .toc li a:hover{color:var(--ochre);}
-.toc li.wide{grid-column:1/-1;}
 .toc li.wide a{border-bottom:1px solid #E4DDD0;margin-top:6px;color:var(--brown);letter-spacing:.06em;}
 .tag{display:inline-block;margin:0 0 18px;padding:3px 12px;font-size:12.5px;letter-spacing:.18em;color:var(--ochre);background:#F1EAE0;border:1px solid var(--line);border-radius:2px;}
 .toc i{font-style:normal;font-size:11.5px;color:var(--ochre);min-width:20px;text-align:right;}
+
+/* 名相检索 */
+.toc .search{position:relative;margin:0 0 12px;}
+.toc .search input{width:100%;padding:9px 12px;font-size:14.5px;color:var(--ink);
+  background:var(--paper);border:1px solid var(--line);border-radius:6px;font-family:inherit;}
+.toc .search input:focus{outline:none;border-color:var(--ochre);}
+.sr{position:absolute;left:0;right:0;top:100%;margin-top:6px;background:var(--paper2);border:1px solid var(--line);
+  border-radius:6px;box-shadow:0 6px 18px rgba(60,45,30,.14);max-height:320px;overflow:auto;z-index:30;}
+.sr a{display:block;padding:8px 12px;text-decoration:none;color:var(--ink2);font-size:14px;border-bottom:1px dotted #EAE3D6;}
+.sr a:hover{background:#F1EAE0;color:var(--ochre);}
+.sr a .ss{display:block;font-size:12px;color:var(--brown);}
+.sr .none{padding:10px 12px;font-size:13px;color:var(--brown);}
+
+/* 折叠卷组 */
+details.vol{border-top:1px solid #EAE3D6;}
+details.vol:first-of-type{border-top:none;}
+details.vol summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:baseline;
+  padding:11px 2px;font-size:15px;font-weight:600;letter-spacing:.12em;color:var(--ink);}
+details.vol summary::before{content:"▸";color:var(--ochre);font-size:12px;margin-right:8px;}
+details.vol[open] summary::before{content:"▾";}
+details.vol summary em{font-style:normal;font-size:12px;color:var(--brown);letter-spacing:.05em;}
+details.vol ol{padding:2px 0 8px 18px;}
+ol.wide-list{list-style:none;margin:10px 0 0;padding:0;border-top:1px solid #EAE3D6;}
+ol.wide-list li.wide a{margin-top:0;}
+
+/* 阅读进度条 */
+#progress{position:fixed;top:0;left:0;height:2.5px;background:var(--ochre);width:0;z-index:50;}
 
 h2{font-size:24px;font-weight:700;letter-spacing:.06em;margin:56px 0 24px;
   padding-top:20px;border-top:1px solid var(--line);}
@@ -282,14 +370,40 @@ __FAVICON__
     <div class="fmeta">底本　唐中天竺沙门般剌蜜帝译，房融笔受（CBETA T19n0945）<br>体例　十卷 · 每节六段 · 历代诸说小栏<br>范式　七处征心 · 十番显见 · 奢摩他三摩禅那<br>版本　v1.0.0 · 二〇二六年十二月</div>
     <div class="fseal">楞</div>
   </div>
-  <nav class="toc"><h4>目　录</h4><ol>__NAV__</ol></nav>
+  <nav class="toc"><h4>目　录</h4><div class="search"><input id="q" type="text" autocomplete="off" placeholder="检索名相、人物、概念…"><div class="sr" id="sr" hidden></div></div>__NAV__</nav>
   <main>__BODY__</main>
   <div class="foot">润泽说 道可道之楞严经 · 通释<br>认贼为子，故受轮转；识取元明，方归寂常</div>
 </div>
+<div id="progress"></div>
+<script>__JS__</script>
 </body>
 </html>"""
 
+JS = """
+(function(){
+var INDEX = __INDEX__;
+var q = document.getElementById('q'), sr = document.getElementById('sr');
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function render(list){
+  if(!list.length){sr.innerHTML='<div class="none">无相近条目</div>';sr.hidden=false;return;}
+  sr.innerHTML=list.slice(0,40).map(function(x){return '<a href="'+x.href+'">'+esc(x.t)+'<span class="ss">'+esc(x.s)+'</span></a>';}).join('');
+  sr.hidden=false;
+}
+q.addEventListener('input',function(){
+  var v=q.value.trim().toLowerCase();
+  if(!v){sr.hidden=true;sr.innerHTML='';return;}
+  render(INDEX.filter(function(x){return x.t.toLowerCase().indexOf(v)>=0 || x.s.toLowerCase().indexOf(v)>=0;}));
+});
+document.addEventListener('click',function(e){if(!sr.contains(e.target)&&e.target!==q) sr.hidden=true;});
+var bar=document.getElementById('progress');
+function upd(){var h=document.documentElement;var p=h.scrollTop/(h.scrollHeight-h.clientHeight||1);bar.style.width=(p*100)+'%';}
+window.addEventListener('scroll',upd,{passive:true});upd();
+})();
+"""
+JS = JS.replace("__INDEX__", INDEX_JSON)
+
 html_out = (HTML.replace("__CSS__", CSS).replace("__NAV__", nav)
-            .replace("__BODY__", body).replace("__FAVICON__", FAVICON))
+            .replace("__BODY__", body).replace("__FAVICON__", FAVICON)
+            .replace("__JS__", JS))
 OUT.write_text(html_out, encoding="utf-8")
-print("ok", len(html_out), "chars |", len(nav_items), "toc items |", OUT)
+print("ok", len(html_out), "chars |", len(sec_order), "节 |", len(_index), "词条索引 |", OUT)
