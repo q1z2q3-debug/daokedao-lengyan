@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="560" fill="#FCFAF6"/>
+<text x="380" y="50" text-anchor="middle" font-size="24" letter-spacing="6" fill="#25211D">六结巾喻 · 一巾六结，结心而解</text>
+<text x="380" y="76" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">巾元止一条，六绾名六结；左右牵巾不解，当于结心解即分散</text>
+
+<!-- 一巾长带 -->
+<rect x="70" y="150" width="620" height="62" rx="10" fill="#EFE7DB" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="92" y="138" font-size="13" fill="#7C6D5C">一巾（一真如本性）</text>
+<text x="668" y="138" text-anchor="end" font-size="13" fill="#7C6D5C">六结（六根随结）</text>
+
+<!-- 六结 -->
+<g font-size="14" text-anchor="middle">
+<g><circle cx="166" cy="181" r="18" fill="#FBF3EE" stroke="#994433" stroke-width="2"/><circle cx="166" cy="181" r="7" fill="none" stroke="#994433" stroke-width="1.5"/><text x="166" y="236" fill="#25211D">眼根</text></g>
+<g><circle cx="262" cy="181" r="18" fill="#FBF3EE" stroke="#994433" stroke-width="2"/><circle cx="262" cy="181" r="7" fill="none" stroke="#994433" stroke-width="1.5"/><text x="262" y="236" fill="#25211D">耳根</text></g>
+<g><circle cx="358" cy="181" r="18" fill="#FBF3EE" stroke="#994433" stroke-width="2"/><circle cx="358" cy="181" r="7" fill="none" stroke="#994433" stroke-width="1.5"/><text x="358" y="236" fill="#25211D">鼻根</text></g>
+<g><circle cx="454" cy="181" r="18" fill="#FBF3EE" stroke="#994433" stroke-width="2"/><circle cx="454" cy="181" r="7" fill="none" stroke="#994433" stroke-width="1.5"/><text x="454" y="236" fill="#25211D">舌根</text></g>
+<g><circle cx="550" cy="181" r="18" fill="#FBF3EE" stroke="#994433" stroke-width="2"/><circle cx="550" cy="181" r="7" fill="none" stroke="#994433" stroke-width="1.5"/><text x="550" y="236" fill="#25211D">身根</text></g>
+<g><circle cx="646" cy="181" r="18" fill="#FBF3EE" stroke="#994433" stroke-width="2"/><circle cx="646" cy="181" r="7" fill="none" stroke="#994433" stroke-width="1.5"/><text x="646" y="236" fill="#25211D">意根</text></g>
+</g>
+
+<!-- 对比：牵巾不解 vs 结心而解 -->
+<rect x="70" y="288" width="290" height="130" rx="10" fill="#FBF3EE" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="215" y="318" text-anchor="middle" font-size="16" fill="#994433">左右牵巾 —— 不解</text>
+<line x1="120" y1="356" x2="185" y2="356" stroke="#7C6D5C" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="310" y1="356" x2="245" y2="356" stroke="#7C6D5C" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="130" y1="340" x2="300" y2="372" stroke="#994433" stroke-width="2.5"/>
+<line x1="300" y1="340" x2="130" y2="372" stroke="#994433" stroke-width="2.5"/>
+<text x="215" y="398" text-anchor="middle" font-size="13" fill="#7C6D5C">向外缘推拉，结仍在，故不解</text>
+
+<rect x="400" y="288" width="290" height="130" rx="10" fill="#FBF3EE" stroke="#994433" stroke-width="1.8"/>
+<text x="545" y="318" text-anchor="middle" font-size="16" fill="#994433">当于结心 —— 解即分散</text>
+<circle cx="545" cy="356" r="14" fill="#994433"/>
+<circle cx="545" cy="356" r="26" fill="none" stroke="#994433" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="545" y1="356" x2="545" y2="330" stroke="#994433" stroke-width="1.2"/>
+<line x1="545" y1="356" x2="585" y2="368" stroke="#994433" stroke-width="1.2"/>
+<line x1="545" y1="356" x2="505" y2="368" stroke="#994433" stroke-width="1.2"/>
+<text x="545" y="398" text-anchor="middle" font-size="13" fill="#7C6D5C">于根结之处脱粘，一处解则余粘自拔</text>
+
+<!-- 三级递进 -->
+<g font-size="15" text-anchor="middle">
+<rect x="120" y="470" width="150" height="52" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="195" y="501">人空（我空）</text>
+<line x1="272" y1="496" x2="318" y2="496" stroke="#994433" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="325" y="470" width="150" height="52" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="400" y="501">法空</text>
+<line x1="477" y1="496" x2="523" y2="496" stroke="#994433" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="530" y="470" width="160" height="52" rx="9" fill="#FBF3EE" stroke="#994433" stroke-width="1.8"/>
+<text x="610" y="494">俱空不生</text>
+<text x="610" y="514" font-size="13" fill="#994433">得无生法忍</text>
+</g>
+<defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#994433"/></marker></defs>
+</svg>
