@@ -87,6 +87,40 @@ def fig_budong():
     parts.append('</svg>')
     return "\n".join(parts)
 
+# ---------- 图三：八还辨见 ----------
+def fig_huan():
+    W, H = 760, 580
+    cx, cy, R = 380, 322, 178
+    # (现相, 还归处)
+    items = [("明", "还日轮"), ("暗", "还黑月"), ("通", "还户牖"), ("拥", "还墙宇"),
+             ("缘", "还分别"), ("空", "还顽虚"), ("尘", "还鬱坱"), ("霁", "还清明")]
+    parts = []
+    parts.append(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" '
+                 f'font-family="{SERIF}" font-size="15" fill="{INK}">')
+    parts.append(f'<rect width="{W}" height="{H}" fill="{PAPER2}"/>')
+    parts.append(f'<text x="380" y="52" text-anchor="middle" font-size="24" letter-spacing="6" fill="{INK}">八还辨见 · 见性无还</text>')
+    parts.append(f'<text x="380" y="78" text-anchor="middle" font-size="13" letter-spacing="2" fill="{BROWN}">八相各还本所因处，唯独能见之性无处可还</text>')
+    for i, (xiang, huan) in enumerate(items):
+        a = math.radians(-90 + i * 360 / 8)
+        x, y = cx + R * math.cos(a), cy + R * math.sin(a)
+        parts.append(f'<line x1="{cx}" y1="{cy}" x2="{x:.1f}" y2="{y:.1f}" stroke="{LINE}" stroke-width="1.5"/>')
+    # 中心圆
+    parts.append(f'<circle cx="{cx}" cy="{cy}" r="86" fill="#FBF3EE" stroke="{OCHRE}" stroke-width="2"/>')
+    parts.append(f'<text x="{cx}" y="{cy-12}" text-anchor="middle" font-size="18" fill="{OCHRE}">见性　无还</text>')
+    parts.append(f'<text x="{cx}" y="{cy+16}" text-anchor="middle" font-size="14.5" fill="{INK2}">不汝还者非汝而谁</text>')
+    # 节点
+    for i, (xiang, huan) in enumerate(items):
+        a = math.radians(-90 + i * 360 / 8)
+        x, y = cx + R * math.cos(a), cy + R * math.sin(a)
+        parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="50" fill="#fff" stroke="{LINE}" stroke-width="1.5"/>')
+        parts.append(f'<text x="{x:.1f}" y="{y-6:.1f}" text-anchor="middle" font-size="16" fill="{INK}">{xiang}</text>')
+        parts.append(f'<text x="{x:.1f}" y="{y+16:.1f}" text-anchor="middle" font-size="13.5" fill="{BROWN}">{huan}</text>')
+    parts.append(f'<text x="380" y="548" text-anchor="middle" font-size="13" fill="{BROWN}">'
+                 f'诸可还者自然非汝；能还得掉的是外缘，还不掉的是见性</text>')
+    parts.append('</svg>')
+    return "\n".join(parts)
+
 (OUT / "qixin.svg").write_text(fig_qixin(), encoding="utf-8")
 (OUT / "budong.svg").write_text(fig_budong(), encoding="utf-8")
+(OUT / "huan.svg").write_text(fig_huan(), encoding="utf-8")
 print("ok", list(p.name for p in OUT.glob("*.svg")))
