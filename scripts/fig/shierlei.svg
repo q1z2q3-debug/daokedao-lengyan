@@ -1,22 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
-<rect width="760" height="560" fill="#FCFAF6"/>
-<text x="380" y="50" text-anchor="middle" font-size="24" letter-spacing="6" fill="#25211D">十二类生 · 业感十二分位</text>
-<text x="380" y="76" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">三世四方和合相涉，由颠倒乱想业因和合而成，非博物分类</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 600" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="600" fill="#FCFAF6"/>
+<text x="380" y="46" text-anchor="middle" font-size="24" letter-spacing="6">十二类生 · 业感十二分位</text>
+<text x="380" y="72" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">三世四方和合相涉，各由颠倒乱想业因和合而成，非博物分类</text>
 
-<g font-size="14" text-anchor="middle">
-<rect x="60" y="112" width="150" height="110" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/><text x="135" y="158" font-size="16" fill="#994433">卵生</text><text x="135" y="190" font-size="12" fill="#7C6D5C">鱼鸟龟蛇</text>
-<rect x="230" y="112" width="150" height="110" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/><text x="305" y="158" font-size="16" fill="#994433">胎生</text><text x="305" y="190" font-size="12" fill="#7C6D5C">人畜龙仙</text>
-<rect x="400" y="112" width="150" height="110" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/><text x="475" y="158" font-size="16" fill="#994433">湿生</text><text x="475" y="190" font-size="12" fill="#7C6D5C">含蠢蠕动</text>
-<rect x="570" y="112" width="130" height="110" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/><text x="635" y="158" font-size="16" fill="#994433">化生</text><text x="635" y="190" font-size="12" fill="#7C6D5C">转蜕飞行</text>
+<text x="70" y="110" font-size="15" fill="#994433">一、四生 · 出生方式</text>
+<rect x="70" y="120" width="160" height="92" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="150" y="150" text-anchor="middle" font-size="15">卵生</text>
+<text x="150" y="180" text-anchor="middle" font-size="12" fill="#7C6D5C">动颠倒 · 鱼鸟龟蛇</text>
+<rect x="244" y="120" width="160" height="92" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="324" y="150" text-anchor="middle" font-size="15">胎生</text>
+<text x="324" y="180" text-anchor="middle" font-size="12" fill="#7C6D5C">欲颠倒 · 人畜龙仙</text>
+<rect x="418" y="120" width="160" height="92" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="498" y="150" text-anchor="middle" font-size="15">湿生</text>
+<text x="498" y="180" text-anchor="middle" font-size="12" fill="#7C6D5C">趣颠倒 · 含蠢蠕动</text>
+<rect x="592" y="120" width="98" height="92" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="641" y="150" text-anchor="middle" font-size="15">化生</text>
+<text x="641" y="180" text-anchor="middle" font-size="12" fill="#7C6D5C">假颠倒</text>
 
-<rect x="60" y="248" width="150" height="110" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/><text x="135" y="294" font-size="16" fill="#994433">有色</text><text x="135" y="326" font-size="12" fill="#7C6D5C">休咎精明</text>
-<rect x="230" y="248" width="150" height="110" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/><text x="305" y="294" font-size="16" fill="#994433">无色</text><text x="305" y="326" font-size="12" fill="#7C6D5C">空散消沉</text>
-<rect x="400" y="248" width="150" height="110" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/><text x="475" y="294" font-size="16" fill="#994433">有想</text><text x="475" y="326" font-size="12" fill="#7C6D5C">神鬼精灵</text>
-<rect x="570" y="248" width="130" height="110" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/><text x="635" y="294" font-size="16" fill="#994433">无想</text><text x="635" y="326" font-size="12" fill="#7C6D5C">土木金石</text>
+<text x="70" y="248" font-size="15" fill="#994433">二、色 · 想 两分</text>
+<rect x="70" y="258" width="160" height="92" rx="9" fill="#F2F4EE" stroke="#DCD5C8"/>
+<text x="150" y="288" text-anchor="middle" font-size="15">有色</text>
+<text x="150" y="318" text-anchor="middle" font-size="12" fill="#7C6D5C">障颠倒 · 休咎精明</text>
+<rect x="244" y="258" width="160" height="92" rx="9" fill="#F2F4EE" stroke="#DCD5C8"/>
+<text x="324" y="288" text-anchor="middle" font-size="15">无色</text>
+<text x="324" y="318" text-anchor="middle" font-size="12" fill="#7C6D5C">惑颠倒 · 空散消沉</text>
+<rect x="418" y="258" width="160" height="92" rx="9" fill="#F2F4EE" stroke="#DCD5C8"/>
+<text x="498" y="288" text-anchor="middle" font-size="15">有想</text>
+<text x="498" y="318" text-anchor="middle" font-size="12" fill="#7C6D5C">影颠倒 · 神鬼精灵</text>
+<rect x="592" y="258" width="98" height="92" rx="9" fill="#F2F4EE" stroke="#DCD5C8"/>
+<text x="641" y="288" text-anchor="middle" font-size="15">无想</text>
+<text x="641" y="318" text-anchor="middle" font-size="12" fill="#7C6D5C">痴颠倒</text>
 
-<rect x="60" y="384" width="150" height="110" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/><text x="135" y="430" font-size="16" fill="#994433">非有色</text><text x="135" y="462" font-size="12" fill="#7C6D5C">水母以虾为目</text>
-<rect x="230" y="384" width="150" height="110" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/><text x="305" y="430" font-size="16" fill="#994433">非无色</text><text x="305" y="462" font-size="12" fill="#7C6D5C">咒诅厌生</text>
-<rect x="400" y="384" width="150" height="110" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/><text x="475" y="430" font-size="16" fill="#994433">非有想</text><text x="475" y="462" font-size="12" fill="#7C6D5C">异质相成</text>
-<rect x="570" y="384" width="130" height="110" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/><text x="635" y="430" font-size="16" fill="#994433">非无想</text><text x="635" y="462" font-size="12" fill="#7C6D5C">土枭破镜鸟</text>
-</g>
+<text x="70" y="386" font-size="15" fill="#994433">三、非色 · 非想 两分</text>
+<rect x="70" y="396" width="160" height="92" rx="9" fill="#EFE7DB" stroke="#DCD5C8"/>
+<text x="150" y="426" text-anchor="middle" font-size="15">非有色</text>
+<text x="150" y="456" text-anchor="middle" font-size="12" fill="#7C6D5C">伪颠倒 · 水母托虾目</text>
+<rect x="244" y="396" width="160" height="92" rx="9" fill="#EFE7DB" stroke="#DCD5C8"/>
+<text x="324" y="426" text-anchor="middle" font-size="15">非无色</text>
+<text x="324" y="456" text-anchor="middle" font-size="12" fill="#7C6D5C">性颠倒 · 咒诅厌生</text>
+<rect x="418" y="396" width="160" height="92" rx="9" fill="#EFE7DB" stroke="#DCD5C8"/>
+<text x="498" y="426" text-anchor="middle" font-size="15">非有想</text>
+<text x="498" y="456" text-anchor="middle" font-size="12" fill="#7C6D5C">罔颠倒 · 异质相成</text>
+<rect x="592" y="396" width="98" height="92" rx="9" fill="#EFE7DB" stroke="#DCD5C8"/>
+<text x="641" y="426" text-anchor="middle" font-size="15">非无想</text>
+<text x="641" y="456" text-anchor="middle" font-size="12" fill="#7C6D5C">杀颠倒</text>
+
+<rect x="70" y="520" width="620" height="48" rx="9" fill="#EFE7DB" stroke="#994433" stroke-width="1.8"/>
+<text x="380" y="550" text-anchor="middle" font-size="13">十二类皆迷执业感所现类相；卵胎湿化是粗相，经广析为十二分位</text>
 </svg>

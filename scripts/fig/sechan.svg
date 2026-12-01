@@ -1,30 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 600" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
 <rect width="760" height="600" fill="#FCFAF6"/>
-<text x="380" y="50" text-anchor="middle" font-size="24" letter-spacing="6" fill="#25211D">四禅层级 · 五不还天（色界）</text>
-<text x="380" y="76" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">四禅伏粗漏苦乐，皆世间定，非正修真三摩地；五不还天阿罗汉所居，不再还欲界</text>
+<text x="380" y="46" text-anchor="middle" font-size="24" letter-spacing="6">四禅层级 · 五不还天（色界）</text>
+<text x="380" y="72" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">四禅皆世间定，伏粗漏苦乐，非正修真三摩地，未脱轮回</text>
 
-<g font-size="14">
-<rect x="70" y="112" width="620" height="86" rx="10" fill="#FBF3EE" stroke="#DCD5C8" stroke-width="1.5"/>
-<text x="96" y="148" font-size="16" fill="#994433">初禅</text>
-<text x="96" y="176" fill="#7C6D5C">离欲生喜乐</text>
-<text x="300" y="158" text-anchor="middle">梵众天 · 梵辅天 · 大梵天</text>
+<rect x="70" y="100" width="620" height="86" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="120" y="136" text-anchor="middle" font-size="16" fill="#994433">初禅</text>
+<text x="120" y="162" text-anchor="middle" font-size="12" fill="#7C6D5C">离生喜乐</text>
+<text x="380" y="150" text-anchor="middle" font-size="14">梵众天 · 梵辅天 · 大梵天</text>
 
-<rect x="70" y="218" width="620" height="86" rx="10" fill="#FBF3EE" stroke="#DCD5C8" stroke-width="1.5"/>
-<text x="96" y="254" font-size="16" fill="#994433">二禅</text>
-<text x="96" y="282" fill="#7C6D5C">定生喜乐</text>
-<text x="300" y="264" text-anchor="middle">少光天 · 无量光天 · 光音天</text>
+<rect x="70" y="198" width="620" height="86" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="120" y="234" text-anchor="middle" font-size="16" fill="#994433">二禅</text>
+<text x="120" y="260" text-anchor="middle" font-size="12" fill="#7C6D5C">定生喜乐</text>
+<text x="380" y="244" text-anchor="middle" font-size="14">少光天 · 无量光天 · 光音天</text>
 
-<rect x="70" y="324" width="620" height="86" rx="10" fill="#FBF3EE" stroke="#DCD5C8" stroke-width="1.5"/>
-<text x="96" y="360" font-size="16" fill="#994433">三禅</text>
-<text x="96" y="388" fill="#7C6D5C">离喜妙乐</text>
-<text x="300" y="370" text-anchor="middle">少净天 · 无量净天 · 遍净天</text>
+<rect x="70" y="296" width="620" height="86" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="120" y="332" text-anchor="middle" font-size="16" fill="#994433">三禅</text>
+<text x="120" y="358" text-anchor="middle" font-size="12" fill="#7C6D5C">离喜妙乐</text>
+<text x="380" y="342" text-anchor="middle" font-size="14">少净天 · 无量净天 · 遍净天</text>
 
-<rect x="70" y="430" width="620" height="86" rx="10" fill="#FBF3EE" stroke="#DCD5C8" stroke-width="1.5"/>
-<text x="96" y="466" font-size="16" fill="#994433">四禅</text>
-<text x="96" y="494" fill="#7C6D5C">舍念清净</text>
-<text x="300" y="476" text-anchor="middle">福生 · 福爱 · 广果 · 无想天</text>
+<rect x="70" y="394" width="620" height="86" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="120" y="430" text-anchor="middle" font-size="16" fill="#994433">四禅</text>
+<text x="120" y="456" text-anchor="middle" font-size="12" fill="#7C6D5C">舍念清净</text>
+<text x="380" y="440" text-anchor="middle" font-size="14">福生天 · 福爱天 · 广果天 · 无想天</text>
 
-<rect x="70" y="538" width="620" height="44" rx="9" fill="#EFE7DB" stroke="#994433" stroke-width="1.8"/>
-<text x="380" y="566" text-anchor="middle" font-size="14">五不还天（净居）：无烦 · 无热 · 善见 · 善现 · 色究竟</text>
-</g>
+<rect x="70" y="500" width="620" height="64" rx="9" fill="#F2F4EE" stroke="#5A7050" stroke-width="1.8"/>
+<text x="380" y="526" text-anchor="middle" font-size="15" fill="#5A7050">五不还天（五净居天）</text>
+<text x="380" y="550" text-anchor="middle" font-size="13" fill="#7C6D5C">无烦 · 无热 · 善见 · 善现 · 色究竟；阿罗汉所居，不再还欲界</text>
 </svg>
