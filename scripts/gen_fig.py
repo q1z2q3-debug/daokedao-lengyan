@@ -149,8 +149,38 @@ def fig_qida():
     parts.append('</svg>')
     return "\n".join(parts)
 
+# ---------- 图五：五浊相织·澄浊还清 ----------
+def fig_zhuo():
+    W, H = 760, 580
+    cx, cy, R = 380, 322, 178
+    items = ["劫浊", "见浊", "烦恼浊", "众生浊", "命浊"]
+    parts = []
+    parts.append(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" '
+                 f'font-family="{SERIF}" font-size="15" fill="{INK}">')
+    parts.append(f'<rect width="{W}" height="{H}" fill="{PAPER2}"/>')
+    parts.append(f'<text x="380" y="52" text-anchor="middle" font-size="24" letter-spacing="6" fill="{INK}">五浊相织 · 澄浊还清</text>')
+    parts.append(f'<text x="380" y="78" text-anchor="middle" font-size="13" letter-spacing="2" fill="{BROWN}">尘投净水、相织成浊；静深不动，沙土自沉，清水现前</text>')
+    n = len(items)
+    for i, name in enumerate(items):
+        a = math.radians(-90 + i * 360 / n)
+        x, y = cx + R * math.cos(a), cy + R * math.sin(a)
+        parts.append(f'<line x1="{cx}" y1="{cy}" x2="{x:.1f}" y2="{y:.1f}" stroke="{LINE}" stroke-width="1.5"/>')
+    parts.append(f'<circle cx="{cx}" cy="{cy}" r="86" fill="#FBF3EE" stroke="{OCHRE}" stroke-width="2"/>')
+    parts.append(f'<text x="{cx}" y="{cy-12}" text-anchor="middle" font-size="18" fill="{OCHRE}">因地心</text>')
+    parts.append(f'<text x="{cx}" y="{cy+16}" text-anchor="middle" font-size="14.5" fill="{INK2}">不生灭 · 澄浊还清</text>')
+    for i, name in enumerate(items):
+        a = math.radians(-90 + i * 360 / n)
+        x, y = cx + R * math.cos(a), cy + R * math.sin(a)
+        parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="48" fill="#fff" stroke="{LINE}" stroke-width="1.5"/>')
+        parts.append(f'<text x="{x:.1f}" y="{y+6:.1f}" text-anchor="middle" font-size="16" fill="{INK}">{name}</text>')
+    parts.append(f'<text x="380" y="548" text-anchor="middle" font-size="13" fill="{BROWN}">'
+                 f'五浊如尘投水、相织妄成；依不生灭圆湛性澄之，初伏客尘、永断无明</text>')
+    parts.append('</svg>')
+    return "\n".join(parts)
+
 (OUT / "qixin.svg").write_text(fig_qixin(), encoding="utf-8")
 (OUT / "budong.svg").write_text(fig_budong(), encoding="utf-8")
 (OUT / "huan.svg").write_text(fig_huan(), encoding="utf-8")
 (OUT / "qida.svg").write_text(fig_qida(), encoding="utf-8")
+(OUT / "zhuo.svg").write_text(fig_zhuo(), encoding="utf-8")
 print("ok", list(p.name for p in OUT.glob("*.svg")))
