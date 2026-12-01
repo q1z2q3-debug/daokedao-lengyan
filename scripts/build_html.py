@@ -182,6 +182,7 @@ body{margin:0;background:var(--paper);color:var(--ink);
 .toc li a:hover{color:var(--ochre);}
 .toc li.wide{grid-column:1/-1;}
 .toc li.wide a{border-bottom:1px solid #E4DDD0;margin-top:6px;color:var(--brown);letter-spacing:.06em;}
+.tag{display:inline-block;margin:0 0 18px;padding:3px 12px;font-size:12.5px;letter-spacing:.18em;color:var(--ochre);background:#F1EAE0;border:1px solid var(--line);border-radius:2px;}
 .toc i{font-style:normal;font-size:11.5px;color:var(--ochre);min-width:20px;text-align:right;}
 
 h2{font-size:24px;font-weight:700;letter-spacing:.06em;margin:56px 0 24px;
