@@ -23,7 +23,7 @@ src = src.replace("# 润泽说 道可道之楞严经\n## 《大佛顶首楞严�
 src = re.sub(r"## 目录\n.*?\n---\n", "", src, count=1, flags=re.S)
 src = src.replace("\n---\n# ", "\n\nSPLIT\n\n# ")
 # 附录 / 小结 内的二级小标题降为三级
-src = re.sub(r"^## ((?:卷一[^\n]*|考辨附录[^\n]*|体例[^\n]*|目录|前言)[^\n]*)",
+src = re.sub(r"^## ((?:体例[^\n]*|目录|前言)[^\n]*)",
              r"### \1", src, flags=re.M)
 src = re.sub(r"^# (卷第[一二三四五六七八九十]+|后记|附录)", r"## \1", src, flags=re.M)
 src = src.replace("\nSPLIT\n", "\n\n---\n")
@@ -153,7 +153,7 @@ for hid, raw in heads:
         idx = m.group(1).replace("第", "").replace("节", "")
         nav_items.append('<li><a href="#%s"><i>%s</i><span>%s</span></a></li>'
                          % (hid, idx, m.group(2)))
-    elif txt.startswith(("卷", "后记", "附录")):
+    elif txt.startswith(("卷", "后记", "附录", "考辨")):
         nav_items.append('<li class="wide"><a href="#%s"><i>·</i><span>%s</span></a></li>'
                          % (hid, txt))
 nav = "\n".join(nav_items)
