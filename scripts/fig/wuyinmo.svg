@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 660" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="660" fill="#FCFAF6"/>
+<text x="380" y="46" text-anchor="middle" font-size="24" letter-spacing="6">五阴区宇 · 魔境销落总览</text>
+<text x="380" y="72" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">阴未尽为区宇；各阴中魔境皆用心交互，主明客退，不作圣心、不作圣解</text>
+
+<rect x="70" y="100" width="620" height="86" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="120" y="136" text-anchor="middle" font-size="16" fill="#994433">色阴</text>
+<text x="120" y="162" text-anchor="middle" font-size="12" fill="#7C6D5C">坚固妄想</text>
+<text x="360" y="142" text-anchor="middle" font-size="14">十善境界：定中功用暂得，非为圣证</text>
+<text x="600" y="142" text-anchor="middle" font-size="13" fill="#5A7050">尽超劫浊</text>
+
+<rect x="70" y="198" width="620" height="86" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="120" y="234" text-anchor="middle" font-size="16" fill="#994433">受阴</text>
+<text x="120" y="260" text-anchor="middle" font-size="12" fill="#7C6D5C">虚明妄想</text>
+<text x="360" y="240" text-anchor="middle" font-size="14">十阴魔：悲狂喜慢过度，悟则无咎</text>
+<text x="600" y="240" text-anchor="middle" font-size="13" fill="#5A7050">尽超见浊</text>
+
+<rect x="70" y="296" width="620" height="86" rx="9" fill="#F2F4EE" stroke="#DCD5C8"/>
+<text x="120" y="332" text-anchor="middle" font-size="16" fill="#5A7050">想阴</text>
+<text x="120" y="358" text-anchor="middle" font-size="12" fill="#7C6D5C">融通妄想</text>
+<text x="360" y="338" text-anchor="middle" font-size="14">十鬼附人：天魔飞精附人，先觉不入轮</text>
+<text x="600" y="338" text-anchor="middle" font-size="13" fill="#5A7050">尽超烦恼浊</text>
+
+<rect x="70" y="394" width="620" height="86" rx="9" fill="#F2F4EE" stroke="#DCD5C8"/>
+<text x="120" y="430" text-anchor="middle" font-size="16" fill="#5A7050">行阴</text>
+<text x="120" y="456" text-anchor="middle" font-size="12" fill="#7C6D5C">幽隐妄想</text>
+<text x="360" y="436" text-anchor="middle" font-size="14">十外道狂解：无因遍常计度，以迷为解</text>
+<text x="600" y="436" text-anchor="middle" font-size="13" fill="#5A7050">尽超众生浊</text>
+
+<rect x="70" y="492" width="620" height="86" rx="9" fill="#EFE7DB" stroke="#DCD5C8"/>
+<text x="120" y="528" text-anchor="middle" font-size="16" fill="#7C6D5C">识阴</text>
+<text x="120" y="554" text-anchor="middle" font-size="12" fill="#7C6D5C">罔象虚无妄想</text>
+<text x="360" y="534" text-anchor="middle" font-size="14">十妄执：因常无知等执，中途成狂</text>
+<text x="600" y="534" text-anchor="middle" font-size="13" fill="#5A7050">尽超命浊</text>
+
+<rect x="70" y="596" width="620" height="44" rx="9" fill="#EFE7DB" stroke="#994433" stroke-width="1.8"/>
+<text x="380" y="624" text-anchor="middle" font-size="14">五阴主人觉悟无惑，群邪近自销殒；五阴尽则五浊次第超越，归无所得</text>
+</svg>
