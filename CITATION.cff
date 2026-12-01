@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: "若引用本书，请用下列格式。"
 title: "润泽说 道可道之楞严经"
-abstract: "《大佛顶首楞严经》十卷通释，以七处征心—十番显见勘验常住真心性净明体；每节六段并附历代诸说小栏。"
+abstract: "《大佛顶首楞严经》十卷通释，由七处征心、十番显见勘验常住真心，至五阴销尽、圆满菩提归无所得；全书五十六节、七图，每节六段并附历代诸说小栏，考辨附录分置。"
 authors:
   - name: "润泽"
 date-released: 2026-12-01
-version: 0.1.0
+version: 1.0.0
 license: CC-BY-NC-SA-4.0
 repository-code: "https://github.com/q1z2q3-debug/daokedao-lengyan"
 url: "https://q1z2q3-debug.github.io/daokedao-lengyan/"
