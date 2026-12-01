@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="480" fill="#FCFAF6"/>
+<text x="380" y="46" text-anchor="middle" font-size="24" letter-spacing="6">二边遣荡 · 非因非缘非自然</text>
+<text x="380" y="72" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">是与非俱遣，因缘与自然俱破；妙觉体离一切戏论名相</text>
+
+<rect x="70" y="108" width="290" height="188" rx="10" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="215" y="144" text-anchor="middle" font-size="16" fill="#994433">遣「是见 · 非见」</text>
+<line x1="105" y1="160" x2="325" y2="160" stroke="#DCD5C8"/>
+<text x="215" y="200" text-anchor="middle" font-size="14">指陈万象，无一是见</text>
+<text x="215" y="234" text-anchor="middle" font-size="14">披剥万物，亦无非见</text>
+<text x="215" y="268" text-anchor="middle" font-size="13" fill="#7C6D5C">如第二月，非体非影</text>
+
+<rect x="400" y="108" width="290" height="188" rx="10" fill="#F2F4EE" stroke="#DCD5C8"/>
+<text x="545" y="144" text-anchor="middle" font-size="16" fill="#5A7050">遣「因缘 · 自然」</text>
+<line x1="435" y1="160" x2="655" y2="160" stroke="#DCD5C8"/>
+<text x="545" y="200" text-anchor="middle" font-size="14">非因、非缘</text>
+<text x="545" y="234" text-anchor="middle" font-size="14">亦非自然、非不自然</text>
+<text x="545" y="268" text-anchor="middle" font-size="13" fill="#7C6D5C">如撮摩虚空，只益自劳</text>
+
+<rect x="70" y="336" width="620" height="88" rx="9" fill="#EFE7DB" stroke="#994433" stroke-width="1.8"/>
+<text x="380" y="366" text-anchor="middle" font-size="14">无非不非 · 无是非是；离一切相，即一切法</text>
+<text x="380" y="396" text-anchor="middle" font-size="13" fill="#7C6D5C">见见之时，见非是见，见犹离见，见不能及</text>
+</svg>
