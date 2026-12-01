@@ -35,20 +35,25 @@ body{margin:0;background:var(--paper);color:var(--ink);
 .sr a .ss{display:block;font-size:12px;color:var(--brown);}
 .sr .none{padding:10px 12px;font-size:13px;color:var(--brown);}
 
-/* 折叠卷组 */
+/* 卷组目录 */
 details.vol{border-top:1px solid #EAE3D6;}
 details.vol:first-of-type{border-top:none;}
-details.vol summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:baseline;
-  padding:11px 2px;font-size:15px;font-weight:600;letter-spacing:.12em;color:var(--ink);}
-details.vol summary::before{content:"▸";color:var(--ochre);font-size:12px;margin-right:8px;}
-details.vol[open] summary::before{content:"▾";}
-details.vol summary em{font-style:normal;font-size:12px;color:var(--brown);letter-spacing:.05em;}
-details.vol ol{padding:2px 0 8px 18px;}
+details.vol summary{cursor:pointer;list-style:none;display:flex;justify-content:flex-start;align-items:baseline;
+  gap:8px;padding:11px 2px;font-size:15px;font-weight:600;letter-spacing:.12em;color:var(--ink);}
+details.vol summary::before{content:"▾";color:var(--ochre);font-size:12px;}
+details.vol:not([open]) summary::before{content:"▸";}
+details.vol summary em{font-style:normal;font-size:12px;color:var(--brown);letter-spacing:.05em;margin-left:auto;}
+details.vol ol{padding:2px 0 8px 26px;}
+.toc li a{display:flex;gap:9px;align-items:baseline;text-align:left;}
+.toc li a span{flex:1;}
 .ltag{display:inline-block;margin:2px 0 0;font-size:12px;font-weight:400;letter-spacing:.14em;color:var(--ochre);background:#F1EAE0;border:1px solid var(--line);border-radius:2px;padding:2px 10px;}
 .lead{margin:2px 0 24px;padding:12px 16px;background:#FBF3EE;border-left:2px solid var(--ochre);font-size:15.5px;color:var(--brown);line-height:1.85;}
 .ldesc{margin:6px 2px 10px;font-size:12.5px;color:var(--brown);line-height:1.7;}
+.line-nav{margin-top:20px;border-top:1px solid var(--line);padding-top:12px;}
+.line-head{font-size:12px;letter-spacing:.22em;color:var(--brown);margin:0 0 10px;}
 details.linevol{border-top:1px solid #EAE3D6;}
-details.linevol summary{font-weight:600;}
+details.linevol:first-of-type{border-top:none;}
+details.linevol summary{font-weight:600;color:var(--brown);}
 ol.wide-list{list-style:none;margin:10px 0 0;padding:0;border-top:1px solid #EAE3D6;}
 ol.wide-list li.wide a{margin-top:0;}
 
@@ -166,10 +171,66 @@ figure.fig svg{display:none;}
     <div class="fsub">《大佛顶首楞严经》通释</div>
     <div class="frule"></div>
     <div class="fname">润　泽　著</div>
-    <div class="fmeta">底本　唐中天竺沙门般剌蜜帝译，房融笔受（CBETA T19n0945）<br>体例　十卷 · 每节六段 · 历代诸说小栏<br>范式　七处征心 · 十番显见 · 奢摩他三摩禅那<br>版本　v1.1.0 · 二〇二六年十二月</div>
+    <div class="fmeta">底本　唐中天竺沙门般剌蜜帝译，房融笔受（CBETA T19n0945）<br>体例　十卷 · 每节六段 · 历代诸说小栏<br>范式　七处征心 · 十番显见 · 奢摩他三摩禅那<br>版本　v1.1.1 · 二〇二六年十二月</div>
     <div class="fseal">楞</div>
   </div>
-  <nav class="toc"><h4>目　录</h4><div class="search"><input id="q" type="text" autocomplete="off" placeholder="检索名相、人物、概念…"><div class="sr" id="sr" hidden></div></div><details class="vol linevol"><summary>破妄<em>6 节</em></summary><p class="ldesc">勘验、破除执心与妄见：你认作「我」的那个心，到底是什么。</p><ol><li><a href="#第三节-征其发心"><i>3</i><span>征其发心</span></a></li>
+  <nav class="toc"><h4>目　录</h4><div class="search"><input id="q" type="text" autocomplete="off" placeholder="检索名相、人物、概念…"><div class="sr" id="sr" hidden></div></div><details class="vol" open><summary>卷一<em>1–9</em></summary><ol><li><a href="#第一节-法会因由"><i>一</i><span>法会因由</span></a></li>
+<li><a href="#第二节-淫席之难与启请"><i>二</i><span>淫席之难与启请</span></a></li>
+<li><a href="#第三节-征其发心"><i>三</i><span>征其发心</span></a></li>
+<li><a href="#第四节-七处征心"><i>四</i><span>七处征心</span></a></li>
+<li><a href="#第五节-二种根本"><i>五</i><span>二种根本</span></a></li>
+<li><a href="#第六节-认贼为子"><i>六</i><span>认贼为子</span></a></li>
+<li><a href="#第七节-见性是心非眼"><i>七</i><span>见性是心非眼</span></a></li>
+<li><a href="#第八节-客尘二义"><i>八</i><span>客尘二义</span></a></li>
+<li><a href="#第九节-见性不动"><i>九</i><span>见性不动</span></a></li></ol></details>
+<details class="vol" open><summary>卷二<em>10–16</em></summary><ol><li><a href="#第十节-观河显见不灭"><i>十</i><span>观河显见不灭</span></a></li>
+<li><a href="#第十一节-垂手正倒大海浮沤"><i>十一</i><span>垂手正倒·大海浮沤</span></a></li>
+<li><a href="#第十二节-八还辨见"><i>十二</i><span>八还辨见</span></a></li>
+<li><a href="#第十三节-显见周遍转物"><i>十三</i><span>显见周遍·转物</span></a></li>
+<li><a href="#第十四节-是非是与非因缘自然"><i>十四</i><span>是非是与非因缘自然</span></a></li>
+<li><a href="#第十五节-二妄见与如来藏性"><i>十五</i><span>二妄见与如来藏性</span></a></li>
+<li><a href="#第十六节-五阴本如来藏"><i>十六</i><span>五阴本如来藏</span></a></li></ol></details>
+<details class="vol" open><summary>卷三<em>17–21</em></summary><ol><li><a href="#第十七节-六入本如来藏"><i>十七</i><span>六入本如来藏</span></a></li>
+<li><a href="#第十八节-十二处本如来藏"><i>十八</i><span>十二处本如来藏</span></a></li>
+<li><a href="#第十九节-十八界本如来藏"><i>十九</i><span>十八界本如来藏</span></a></li>
+<li><a href="#第二十节-破四大和合地水火风"><i>二十</i><span>破四大和合·地水火风</span></a></li>
+<li><a href="#第二十一节-空大见大识大"><i>二十一</i><span>空大·见大·识大</span></a></li></ol></details>
+<details class="vol" open><summary>卷四<em>22–26</em></summary><ol><li><a href="#第二十二节-心遍十方阿难偈赞"><i>二十二</i><span>心遍十方·阿难偈赞</span></a></li>
+<li><a href="#第二十三节-觉明为咎世界相续"><i>二十三</i><span>觉明为咎·世界相续</span></a></li>
+<li><a href="#第二十四节-众生相续业果相续"><i>二十四</i><span>众生相续·业果相续</span></a></li>
+<li><a href="#第二十五节-迷无因七大圆融"><i>二十五</i><span>迷无因·七大圆融</span></a></li>
+<li><a href="#第二十六节-演若达多破因缘自然"><i>二十六</i><span>演若达多·破因缘自然</span></a></li></ol></details>
+<details class="vol" open><summary>卷五<em>27–32</em></summary><ol><li><a href="#第二十七节-二决定义五浊"><i>二十七</i><span>二决定义·五浊</span></a></li>
+<li><a href="#第二十八节-六根功德一门深入击钟辨闻"><i>二十八</i><span>六根功德·一门深入·击钟辨闻</span></a></li>
+<li><a href="#第二十九节-六结巾喻六解一亡"><i>二十九</i><span>六结巾喻·六解一亡</span></a></li>
+<li><a href="#第三十节-圆通陈悟六尘门"><i>三十</i><span>圆通陈悟·六尘门</span></a></li>
+<li><a href="#第三十一节-圆通陈悟根门与七大"><i>三十一</i><span>圆通陈悟·根门与七大</span></a></li>
+<li><a href="#第三十二节-大势至念佛圆通"><i>三十二</i><span>大势至念佛圆通</span></a></li></ol></details>
+<details class="vol" open><summary>卷六<em>33–36</em></summary><ol><li><a href="#第三十三节-观世音耳根圆通反闻闻自性"><i>三十三</i><span>观世音耳根圆通·反闻闻自性</span></a></li>
+<li><a href="#第三十四节-三十二应十四无畏四不思议"><i>三十四</i><span>三十二应·十四无畏·四不思议</span></a></li>
+<li><a href="#第三十五节-文殊拣选此方真教体在音闻"><i>三十五</i><span>文殊拣选·此方真教体在音闻</span></a></li>
+<li><a href="#第三十六节-四种清净明诲三决定义"><i>三十六</i><span>四种清净明诲·三决定义</span></a></li></ol></details>
+<details class="vol" open><summary>卷七<em>37–40</em></summary><ol><li><a href="#第三十七节-持戒诵咒建立道场"><i>三十七</i><span>持戒诵咒·建立道场</span></a></li>
+<li><a href="#第三十八节-佛顶神咒咒心功德"><i>三十八</i><span>佛顶神咒·咒心功德</span></a></li>
+<li><a href="#第三十九节-乾慧地修行渐次"><i>三十九</i><span>乾慧地·修行渐次</span></a></li>
+<li><a href="#第四十节-众生世界二颠倒十二类生"><i>四十</i><span>众生世界二颠倒·十二类生</span></a></li></ol></details>
+<details class="vol" open><summary>卷八<em>41–46</em></summary><ol><li><a href="#第四十一节-三渐次除助因刳正性违现业"><i>四十一</i><span>三渐次·除助因·刳正性·违现业</span></a></li>
+<li><a href="#第四十二节-乾慧地十信十住"><i>四十二</i><span>乾慧地·十信·十住</span></a></li>
+<li><a href="#第四十三节-十行十回向四加行十地等觉"><i>四十三</i><span>十行·十回向·四加行·十地·等觉</span></a></li>
+<li><a href="#第四十四节-情想分界六道升沉"><i>四十四</i><span>情想分界·六道升沉</span></a></li>
+<li><a href="#第四十五节-十习因六交报"><i>四十五</i><span>十习因·六交报</span></a></li>
+<li><a href="#第四十六节-鬼畜人酬债十种仙欲界六天"><i>四十六</i><span>鬼畜人酬债·十种仙·欲界六天</span></a></li></ol></details>
+<details class="vol" open><summary>卷九<em>47–52</em></summary><ol><li><a href="#第四十七节-四禅五不还天色界"><i>四十七</i><span>四禅·五不还天·色界</span></a></li>
+<li><a href="#第四十八节-四空天无色界阿修罗七趣"><i>四十八</i><span>四空天·无色界·阿修罗·七趣</span></a></li>
+<li><a href="#第四十九节-魔事总说五阴主人"><i>四十九</i><span>魔事总说·五阴主人</span></a></li>
+<li><a href="#第五十节-色阴区宇十善境界"><i>五十</i><span>色阴区宇·十善境界</span></a></li>
+<li><a href="#第五十一节-受阴区宇十阴魔"><i>五十一</i><span>受阴区宇·十阴魔</span></a></li>
+<li><a href="#第五十二节-想阴区宇十鬼附人"><i>五十二</i><span>想阴区宇·十鬼附人</span></a></li></ol></details>
+<details class="vol" open><summary>卷十<em>53–56</em></summary><ol><li><a href="#第五十三节-行阴区宇十种外道狂解"><i>五十三</i><span>行阴区宇·十种外道狂解</span></a></li>
+<li><a href="#第五十四节-识阴区宇十种妄执"><i>五十四</i><span>识阴区宇·十种妄执</span></a></li>
+<li><a href="#第五十五节-识阴尽诸根互用圆满菩提归无所得"><i>五十五</i><span>识阴尽·诸根互用·圆满菩提归无所得</span></a></li>
+<li><a href="#第五十六节-五阴本因同是妄想理顿悟事渐尽持经结经"><i>五十六</i><span>五阴本因同是妄想·理顿悟事渐尽·持经结经</span></a></li></ol></details>
+<div class="line-nav"><p class="line-head">循主线读</p><details class="vol linevol"><summary>破妄<em>6 节</em></summary><p class="ldesc">勘验、破除执心与妄见：你认作「我」的那个心，到底是什么。</p><ol><li><a href="#第三节-征其发心"><i>3</i><span>征其发心</span></a></li>
 <li><a href="#第四节-七处征心"><i>4</i><span>七处征心</span></a></li>
 <li><a href="#第五节-二种根本"><i>5</i><span>二种根本</span></a></li>
 <li><a href="#第六节-认贼为子"><i>6</i><span>认贼为子</span></a></li>
@@ -224,63 +285,7 @@ figure.fig svg{display:none;}
 <li><a href="#第五十一节-受阴区宇十阴魔"><i>51</i><span>受阴区宇·十阴魔</span></a></li>
 <li><a href="#第五十二节-想阴区宇十鬼附人"><i>52</i><span>想阴区宇·十鬼附人</span></a></li>
 <li><a href="#第五十三节-行阴区宇十种外道狂解"><i>53</i><span>行阴区宇·十种外道狂解</span></a></li>
-<li><a href="#第五十四节-识阴区宇十种妄执"><i>54</i><span>识阴区宇·十种妄执</span></a></li></ol></details>
-<details class="vol"><summary>卷一<em>1–9</em></summary><ol><li><a href="#第一节-法会因由"><i>一</i><span>法会因由</span></a></li>
-<li><a href="#第二节-淫席之难与启请"><i>二</i><span>淫席之难与启请</span></a></li>
-<li><a href="#第三节-征其发心"><i>三</i><span>征其发心</span></a></li>
-<li><a href="#第四节-七处征心"><i>四</i><span>七处征心</span></a></li>
-<li><a href="#第五节-二种根本"><i>五</i><span>二种根本</span></a></li>
-<li><a href="#第六节-认贼为子"><i>六</i><span>认贼为子</span></a></li>
-<li><a href="#第七节-见性是心非眼"><i>七</i><span>见性是心非眼</span></a></li>
-<li><a href="#第八节-客尘二义"><i>八</i><span>客尘二义</span></a></li>
-<li><a href="#第九节-见性不动"><i>九</i><span>见性不动</span></a></li></ol></details>
-<details class="vol"><summary>卷二<em>10–16</em></summary><ol><li><a href="#第十节-观河显见不灭"><i>十</i><span>观河显见不灭</span></a></li>
-<li><a href="#第十一节-垂手正倒大海浮沤"><i>十一</i><span>垂手正倒·大海浮沤</span></a></li>
-<li><a href="#第十二节-八还辨见"><i>十二</i><span>八还辨见</span></a></li>
-<li><a href="#第十三节-显见周遍转物"><i>十三</i><span>显见周遍·转物</span></a></li>
-<li><a href="#第十四节-是非是与非因缘自然"><i>十四</i><span>是非是与非因缘自然</span></a></li>
-<li><a href="#第十五节-二妄见与如来藏性"><i>十五</i><span>二妄见与如来藏性</span></a></li>
-<li><a href="#第十六节-五阴本如来藏"><i>十六</i><span>五阴本如来藏</span></a></li></ol></details>
-<details class="vol"><summary>卷三<em>17–21</em></summary><ol><li><a href="#第十七节-六入本如来藏"><i>十七</i><span>六入本如来藏</span></a></li>
-<li><a href="#第十八节-十二处本如来藏"><i>十八</i><span>十二处本如来藏</span></a></li>
-<li><a href="#第十九节-十八界本如来藏"><i>十九</i><span>十八界本如来藏</span></a></li>
-<li><a href="#第二十节-破四大和合地水火风"><i>二十</i><span>破四大和合·地水火风</span></a></li>
-<li><a href="#第二十一节-空大见大识大"><i>二十一</i><span>空大·见大·识大</span></a></li></ol></details>
-<details class="vol"><summary>卷四<em>22–26</em></summary><ol><li><a href="#第二十二节-心遍十方阿难偈赞"><i>二十二</i><span>心遍十方·阿难偈赞</span></a></li>
-<li><a href="#第二十三节-觉明为咎世界相续"><i>二十三</i><span>觉明为咎·世界相续</span></a></li>
-<li><a href="#第二十四节-众生相续业果相续"><i>二十四</i><span>众生相续·业果相续</span></a></li>
-<li><a href="#第二十五节-迷无因七大圆融"><i>二十五</i><span>迷无因·七大圆融</span></a></li>
-<li><a href="#第二十六节-演若达多破因缘自然"><i>二十六</i><span>演若达多·破因缘自然</span></a></li></ol></details>
-<details class="vol"><summary>卷五<em>27–32</em></summary><ol><li><a href="#第二十七节-二决定义五浊"><i>二十七</i><span>二决定义·五浊</span></a></li>
-<li><a href="#第二十八节-六根功德一门深入击钟辨闻"><i>二十八</i><span>六根功德·一门深入·击钟辨闻</span></a></li>
-<li><a href="#第二十九节-六结巾喻六解一亡"><i>二十九</i><span>六结巾喻·六解一亡</span></a></li>
-<li><a href="#第三十节-圆通陈悟六尘门"><i>三十</i><span>圆通陈悟·六尘门</span></a></li>
-<li><a href="#第三十一节-圆通陈悟根门与七大"><i>三十一</i><span>圆通陈悟·根门与七大</span></a></li>
-<li><a href="#第三十二节-大势至念佛圆通"><i>三十二</i><span>大势至念佛圆通</span></a></li></ol></details>
-<details class="vol"><summary>卷六<em>33–36</em></summary><ol><li><a href="#第三十三节-观世音耳根圆通反闻闻自性"><i>三十三</i><span>观世音耳根圆通·反闻闻自性</span></a></li>
-<li><a href="#第三十四节-三十二应十四无畏四不思议"><i>三十四</i><span>三十二应·十四无畏·四不思议</span></a></li>
-<li><a href="#第三十五节-文殊拣选此方真教体在音闻"><i>三十五</i><span>文殊拣选·此方真教体在音闻</span></a></li>
-<li><a href="#第三十六节-四种清净明诲三决定义"><i>三十六</i><span>四种清净明诲·三决定义</span></a></li></ol></details>
-<details class="vol"><summary>卷七<em>37–40</em></summary><ol><li><a href="#第三十七节-持戒诵咒建立道场"><i>三十七</i><span>持戒诵咒·建立道场</span></a></li>
-<li><a href="#第三十八节-佛顶神咒咒心功德"><i>三十八</i><span>佛顶神咒·咒心功德</span></a></li>
-<li><a href="#第三十九节-乾慧地修行渐次"><i>三十九</i><span>乾慧地·修行渐次</span></a></li>
-<li><a href="#第四十节-众生世界二颠倒十二类生"><i>四十</i><span>众生世界二颠倒·十二类生</span></a></li></ol></details>
-<details class="vol"><summary>卷八<em>41–46</em></summary><ol><li><a href="#第四十一节-三渐次除助因刳正性违现业"><i>四十一</i><span>三渐次·除助因·刳正性·违现业</span></a></li>
-<li><a href="#第四十二节-乾慧地十信十住"><i>四十二</i><span>乾慧地·十信·十住</span></a></li>
-<li><a href="#第四十三节-十行十回向四加行十地等觉"><i>四十三</i><span>十行·十回向·四加行·十地·等觉</span></a></li>
-<li><a href="#第四十四节-情想分界六道升沉"><i>四十四</i><span>情想分界·六道升沉</span></a></li>
-<li><a href="#第四十五节-十习因六交报"><i>四十五</i><span>十习因·六交报</span></a></li>
-<li><a href="#第四十六节-鬼畜人酬债十种仙欲界六天"><i>四十六</i><span>鬼畜人酬债·十种仙·欲界六天</span></a></li></ol></details>
-<details class="vol"><summary>卷九<em>47–52</em></summary><ol><li><a href="#第四十七节-四禅五不还天色界"><i>四十七</i><span>四禅·五不还天·色界</span></a></li>
-<li><a href="#第四十八节-四空天无色界阿修罗七趣"><i>四十八</i><span>四空天·无色界·阿修罗·七趣</span></a></li>
-<li><a href="#第四十九节-魔事总说五阴主人"><i>四十九</i><span>魔事总说·五阴主人</span></a></li>
-<li><a href="#第五十节-色阴区宇十善境界"><i>五十</i><span>色阴区宇·十善境界</span></a></li>
-<li><a href="#第五十一节-受阴区宇十阴魔"><i>五十一</i><span>受阴区宇·十阴魔</span></a></li>
-<li><a href="#第五十二节-想阴区宇十鬼附人"><i>五十二</i><span>想阴区宇·十鬼附人</span></a></li></ol></details>
-<details class="vol"><summary>卷十<em>53–56</em></summary><ol><li><a href="#第五十三节-行阴区宇十种外道狂解"><i>五十三</i><span>行阴区宇·十种外道狂解</span></a></li>
-<li><a href="#第五十四节-识阴区宇十种妄执"><i>五十四</i><span>识阴区宇·十种妄执</span></a></li>
-<li><a href="#第五十五节-识阴尽诸根互用圆满菩提归无所得"><i>五十五</i><span>识阴尽·诸根互用·圆满菩提归无所得</span></a></li>
-<li><a href="#第五十六节-五阴本因同是妄想理顿悟事渐尽持经结经"><i>五十六</i><span>五阴本因同是妄想·理顿悟事渐尽·持经结经</span></a></li></ol></details>
+<li><a href="#第五十四节-识阴区宇十种妄执"><i>54</i><span>识阴区宇·十种妄执</span></a></li></ol></details></div>
 <ol class="wide-list"><li class="wide"><a href="#卷第一"><i>·</i><span>卷第一</span></a></li>
 <li class="wide"><a href="#卷一小结"><i>·</i><span>卷一小结</span></a></li>
 <li class="wide"><a href="#卷第二"><i>·</i><span>卷第二</span></a></li>

@@ -5,7 +5,7 @@ abstract: "《大佛顶首楞严经》十卷通释，由七处征心、十番显
 authors:
   - name: "润泽"
 date-released: 2026-12-01
-version: 1.1.0
+version: 1.1.1
 license: CC-BY-NC-SA-4.0
 repository-code: "https://github.com/q1z2q3-debug/daokedao-lengyan"
 url: "https://q1z2q3-debug.github.io/daokedao-lengyan/"

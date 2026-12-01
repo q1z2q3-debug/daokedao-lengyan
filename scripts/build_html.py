@@ -294,18 +294,18 @@ for hid, raw in heads:
     elif txt.startswith(("卷", "后记", "附录", "考辨")):
         wide.append((hid, txt))
 
-# 目录：按卷折叠（默认收起），卷末小结与附录单列
+# 目录：按卷分组（默认展开，节题直列），卷末小结与附录单列
 _grp_html = []
 for a, b, name in VOL_RANGES:
     items = groups[name]
     if not items:
         continue
     lis = "\n".join('<li><a href="#%s"><i>%s</i><span>%s</span></a></li>' % it for it in items)
-    _grp_html.append('<details class="vol"><summary>%s<em>%d–%d</em></summary><ol>%s</ol></details>'
+    _grp_html.append('<details class="vol" open><summary>%s<em>%d–%d</em></summary><ol>%s</ol></details>'
                      % (name, a, b, lis))
 wide_html = "\n".join('<li class="wide"><a href="#%s"><i>·</i><span>%s</span></a></li>' % w for w in wide)
 
-# 四主线索引：按主线索引，兼线不重复列
+# 四主线索引：后置为辅助视图，按主线索引，兼线不重复列
 line_groups = {k: [] for k in LINE_ORDER}
 for num in sec_order:
     ln = sec_line.get(num)
@@ -322,8 +322,8 @@ for k in LINE_ORDER:
     lis = "\n".join('<li><a href="#%s"><i>%d</i><span>%s</span></a></li>' % (h, n, t) for h, n, t in items)
     _line_html.append('<details class="vol linevol"><summary>%s<em>%d 节</em></summary>'
                       '<p class="ldesc">%s</p><ol>%s</ol></details>' % (k, len(items), LINE_DESC[k], lis))
-line_nav = "\n".join(_line_html)
-nav = line_nav + ("\n" if line_nav else "") + "\n".join(_grp_html) + ('\n<ol class="wide-list">%s</ol>' % wide_html if wide_html else "")
+line_nav = ('<div class="line-nav"><p class="line-head">循主线读</p>' + "\n".join(_line_html) + "</div>") if _line_html else ""
+nav = "\n".join(_grp_html) + ("\n" + line_nav if line_nav else "") + ('\n<ol class="wide-list">%s</ol>' % wide_html if wide_html else "")
 
 # 名相检索索引
 import json
@@ -392,20 +392,25 @@ body{margin:0;background:var(--paper);color:var(--ink);
 .sr a .ss{display:block;font-size:12px;color:var(--brown);}
 .sr .none{padding:10px 12px;font-size:13px;color:var(--brown);}
 
-/* 折叠卷组 */
+/* 卷组目录 */
 details.vol{border-top:1px solid #EAE3D6;}
 details.vol:first-of-type{border-top:none;}
-details.vol summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:baseline;
-  padding:11px 2px;font-size:15px;font-weight:600;letter-spacing:.12em;color:var(--ink);}
-details.vol summary::before{content:"▸";color:var(--ochre);font-size:12px;margin-right:8px;}
-details.vol[open] summary::before{content:"▾";}
-details.vol summary em{font-style:normal;font-size:12px;color:var(--brown);letter-spacing:.05em;}
-details.vol ol{padding:2px 0 8px 18px;}
+details.vol summary{cursor:pointer;list-style:none;display:flex;justify-content:flex-start;align-items:baseline;
+  gap:8px;padding:11px 2px;font-size:15px;font-weight:600;letter-spacing:.12em;color:var(--ink);}
+details.vol summary::before{content:"▾";color:var(--ochre);font-size:12px;}
+details.vol:not([open]) summary::before{content:"▸";}
+details.vol summary em{font-style:normal;font-size:12px;color:var(--brown);letter-spacing:.05em;margin-left:auto;}
+details.vol ol{padding:2px 0 8px 26px;}
+.toc li a{display:flex;gap:9px;align-items:baseline;text-align:left;}
+.toc li a span{flex:1;}
 .ltag{display:inline-block;margin:2px 0 0;font-size:12px;font-weight:400;letter-spacing:.14em;color:var(--ochre);background:#F1EAE0;border:1px solid var(--line);border-radius:2px;padding:2px 10px;}
 .lead{margin:2px 0 24px;padding:12px 16px;background:#FBF3EE;border-left:2px solid var(--ochre);font-size:15.5px;color:var(--brown);line-height:1.85;}
 .ldesc{margin:6px 2px 10px;font-size:12.5px;color:var(--brown);line-height:1.7;}
+.line-nav{margin-top:20px;border-top:1px solid var(--line);padding-top:12px;}
+.line-head{font-size:12px;letter-spacing:.22em;color:var(--brown);margin:0 0 10px;}
 details.linevol{border-top:1px solid #EAE3D6;}
-details.linevol summary{font-weight:600;}
+details.linevol:first-of-type{border-top:none;}
+details.linevol summary{font-weight:600;color:var(--brown);}
 ol.wide-list{list-style:none;margin:10px 0 0;padding:0;border-top:1px solid #EAE3D6;}
 ol.wide-list li.wide a{margin-top:0;}
 
@@ -496,7 +501,7 @@ __FAVICON__
     <div class="fsub">《大佛顶首楞严经》通释</div>
     <div class="frule"></div>
     <div class="fname">润　泽　著</div>
-    <div class="fmeta">底本　唐中天竺沙门般剌蜜帝译，房融笔受（CBETA T19n0945）<br>体例　十卷 · 每节六段 · 历代诸说小栏<br>范式　七处征心 · 十番显见 · 奢摩他三摩禅那<br>版本　v1.1.0 · 二〇二六年十二月</div>
+    <div class="fmeta">底本　唐中天竺沙门般剌蜜帝译，房融笔受（CBETA T19n0945）<br>体例　十卷 · 每节六段 · 历代诸说小栏<br>范式　七处征心 · 十番显见 · 奢摩他三摩禅那<br>版本　v1.1.1 · 二〇二六年十二月</div>
     <div class="fseal">楞</div>
   </div>
   <nav class="toc"><h4>目　录</h4><div class="search"><input id="q" type="text" autocomplete="off" placeholder="检索名相、人物、概念…"><div class="sr" id="sr" hidden></div></div>__NAV__</nav>
