@@ -31,6 +31,11 @@ def vol_of(n):
         if a <= n <= b: return name
     return ''
 
+def vol_idx(n):
+    for i,(a,b,_) in enumerate(VOL_RANGES, 1):
+        if a <= n <= b: return i
+    return ''
+
 # ---------- 四条主线归属：节号 -> (主线, 定位导语) ----------
 # 破妄：勘验破除执心妄见；显真：开显不生灭真心藏性圆通；
 # 修证：因地戒咒位次渐次果报；歧路：自以为到而未到的岔口邪解。
@@ -234,10 +239,38 @@ FIG_CAP = {
     "hugong": ("诸根互用 · 归无所得",
               "看图要看：六根环绕识阴尽中心，一根具根之用、见闻通邻；如净琉璃内含宝月，圆满菩提本自具足，修唯除妄、归无所得。"),
 }
+# 图占位 -> 所属节号与节内图序（md 阶段扫描，供卷-节制编号）
+fig_num = {}
+fig_seq = {}
+_cur = None
+_cur_figs = []
+def _flush():
+    for i, k in enumerate(_cur_figs, 1):
+        fig_seq[k] = i
+for _l in src.split("\n"):
+    _mh = re.match(r"^## 第([一二三四五六七八九十]+)节", _l)
+    if _mh:
+        _flush(); _cur_figs = []
+        _cur = cn2num(_mh.group(1)); continue
+    _ff = re.search(r"<!-- FIG:(\w+) -->", _l)
+    if _ff:
+        k = _ff.group(1)
+        fig_num[k] = _cur; _cur_figs.append(k)
+_flush()
+from collections import Counter
+_multi = {n for n, c in Counter(fig_num.values()).items() if c > 1}
+
 def _fig(m):
     key = m.group(1)
     svg = (ROOT / "scripts" / "fig" / f"{key}.svg").read_text(encoding="utf-8")
     cap, note = FIG_CAP[key]
+    title = re.sub(r'^图[一二三四五六七八九十百]+[　\s]*', '', cap)
+    num = fig_num.get(key)
+    if num:
+        base = f"图{vol_idx(num)}-{num}"
+        label = f"{base}-{fig_seq[key]}　{title}" if num in _multi else f"{base}　{title}"
+    else:
+        label = title
     vb = re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', svg)
     w, h = (float(vb.group(1)), float(vb.group(2))) if vb else (760, 588)
     pad = h / w * 100
@@ -245,7 +278,7 @@ def _fig(m):
     bg = ('<div class="fig-bg" style="padding-bottom:%.2f%%;'
           'background-image:url(\'%s\')"></div>' % (pad, data))
     return ('<figure class="fig">%s<figcaption>%s<br><span>%s</span></figcaption></figure>'
-            % (bg, cap, note))
+            % (bg, label, note))
 src = re.sub(r"<!-- FIG:(\w+) -->", _fig, src)
 
 # ---------- 名相词条检索索引（md 阶段按节归集） ----------
@@ -501,7 +534,7 @@ __FAVICON__
     <div class="fsub">《大佛顶首楞严经》通释</div>
     <div class="frule"></div>
     <div class="fname">润　泽　著</div>
-    <div class="fmeta">底本　唐中天竺沙门般剌蜜帝译，房融笔受（CBETA T19n0945）<br>体例　十卷 · 每节六段 · 历代诸说小栏<br>范式　七处征心 · 十番显见 · 奢摩他三摩禅那<br>版本　v1.1.1 · 二〇二六年十二月</div>
+    <div class="fmeta">底本　唐中天竺沙门般剌蜜帝译，房融笔受（CBETA T19n0945）<br>体例　十卷 · 每节六段 · 历代诸说小栏<br>范式　七处征心 · 十番显见 · 奢摩他三摩禅那<br>版本　v1.1.2 · 二〇二六年十二月</div>
     <div class="fseal">楞</div>
   </div>
   <nav class="toc"><h4>目　录</h4><div class="search"><input id="q" type="text" autocomplete="off" placeholder="检索名相、人物、概念…"><div class="sr" id="sr" hidden></div></div>__NAV__</nav>
