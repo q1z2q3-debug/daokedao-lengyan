@@ -54,6 +54,17 @@ cp "book/楞严经·阅读版.html" docs/book.html
 
 单文件自包含：CSS 内联、零外链、零第三方库、零远程请求；目录折叠、名相检索与阅读进度用内联极简脚本，断网可用。
 
+### 安卓离线包
+
+```bash
+python3 scripts/build_apk_assets.py lengyan   # 灌离线页与宋体子集到 dist/apk-lengyan
+cd dist/apk-lengyan && ./build.sh              # aapt2 → javac → d8 → 对齐 → release 签名
+```
+
+- 产物：`docs/dl/lengyan-1.1.2.apk`（约 1.5 MB），零权限、断网可读、宋体子集内置；工程源码在 `dist/apk-lengyan/`，灌入的资产与编译中间物经 `.gitignore` 排除，可由上两条命令重建。
+- 签名：系列统一 release 证书（`runze-release`），与其余读本同一证书；证书材料不入库。
+
+
 ## 勘误
 
 错字、断句、注家出处、梵文转写等逐条登记于 [`errata.md`](errata.md)；读者可提 Issue 或在表内追加"待核"条目，作者核订后回填订正与依据。
