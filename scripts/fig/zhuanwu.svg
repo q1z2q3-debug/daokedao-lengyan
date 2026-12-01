@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="500" fill="#FCFAF6"/>
+<text x="380" y="46" text-anchor="middle" font-size="24" letter-spacing="6">显见周遍 · 转物</text>
+<text x="380" y="72" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">大小属前尘，见性无舒缩；空体无方，随器现方</text>
+
+<rect x="70" y="102" width="290" height="120" rx="10" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="215" y="138" text-anchor="middle" font-size="15" fill="#994433">方器中见方空</text>
+<text x="215" y="176" text-anchor="middle" font-size="13" fill="#7C6D5C">空本无方，因器现方</text>
+<rect x="400" y="102" width="290" height="120" rx="10" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="545" y="138" text-anchor="middle" font-size="15" fill="#994433">圆器中见圆空</text>
+<text x="545" y="176" text-anchor="middle" font-size="13" fill="#7C6D5C">换器则空不随器定</text>
+
+<rect x="70" y="256" width="290" height="140" rx="10" fill="#EFE7DB" stroke="#DCD5C8"/>
+<text x="215" y="292" text-anchor="middle" font-size="16" fill="#7C6D5C">迷 · 为物所转</text>
+<text x="215" y="330" text-anchor="middle" font-size="13">迷己为物，失于本心</text>
+<text x="215" y="362" text-anchor="middle" font-size="13" fill="#7C6D5C">在境中观大观小，被境量限</text>
+
+<rect x="400" y="256" width="290" height="140" rx="10" fill="#F2F4EE" stroke="#5A7050" stroke-width="1.8"/>
+<text x="545" y="292" text-anchor="middle" font-size="16" fill="#5A7050">悟 · 能转物</text>
+<text x="545" y="330" text-anchor="middle" font-size="13">身心圆明，不动道场</text>
+<text x="545" y="362" text-anchor="middle" font-size="13" fill="#7C6D5C">一毛端遍能含受十方国土</text>
+
+<rect x="70" y="424" width="620" height="48" rx="9" fill="#EFE7DB" stroke="#994433" stroke-width="1.8"/>
+<text x="380" y="454" text-anchor="middle" font-size="14">大小不在见上，在迷悟上；转物非用力改物，乃心不为境转</text>
+</svg>
