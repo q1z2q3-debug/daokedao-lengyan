@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 580" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="580" fill="#FCFAF6"/>
+<text x="380" y="48" text-anchor="middle" font-size="24" letter-spacing="6" fill="#25211D">四种清净明诲 · 戒定慧三无漏学</text>
+<text x="380" y="74" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">摄心为戒，因戒生定，因定发慧；四诲为修三昧根本大戒</text>
+
+<g font-size="14" text-anchor="middle">
+<rect x="150" y="104" width="150" height="44" rx="9" fill="#EFE7DB" stroke="#DCD5C8"/>
+<text x="225" y="131">摄心为戒</text>
+<line x1="302" y1="126" x2="356" y2="126" stroke="#994433" stroke-width="2" marker-end="url(#m)"/>
+<rect x="360" y="104" width="150" height="44" rx="9" fill="#EFE7DB" stroke="#DCD5C8"/>
+<text x="435" y="131">因戒生定</text>
+<line x1="512" y1="126" x2="566" y2="126" stroke="#994433" stroke-width="2" marker-end="url(#m)"/>
+<rect x="570" y="104" width="150" height="44" rx="9" fill="#EFE7DB" stroke="#DCD5C8"/>
+<text x="645" y="131">因定发慧</text>
+</g>
+
+<g font-size="14" text-anchor="middle">
+<rect x="70" y="190" width="290" height="150" rx="10" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="215" y="224" font-size="17" fill="#994433">第一　断婬</text>
+<text x="215" y="264" fill="#25211D">喻：蒸沙石欲成饭</text>
+<text x="215" y="296" font-size="13" fill="#7C6D5C">经百千劫，只名热沙，以非饭本故</text>
+
+<rect x="400" y="190" width="290" height="150" rx="10" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="545" y="224" font-size="17" fill="#994433">第二　断杀</text>
+<text x="545" y="264" fill="#25211D">喻：自塞其耳，高声大叫</text>
+<text x="545" y="296" font-size="13" fill="#7C6D5C">求人不闻，欲隐弥露</text>
+
+<rect x="70" y="366" width="290" height="150" rx="10" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="215" y="400" font-size="17" fill="#994433">第三　断偷</text>
+<text x="215" y="440" fill="#25211D">喻：水灌漏卮，欲求其满</text>
+<text x="215" y="472" font-size="13" fill="#7C6D5C">纵经尘劫，终无平复</text>
+
+<rect x="400" y="366" width="290" height="150" rx="10" fill="#FBF3EE" stroke="#994433" stroke-width="1.8"/>
+<text x="545" y="400" font-size="17" fill="#994433">第四　断大妄语</text>
+<text x="545" y="440" fill="#25211D">喻：刻人粪为栴檀形</text>
+<text x="545" y="472" font-size="13" fill="#7C6D5C">欲求香气，无有是处；未证言证，灭佛种</text>
+</g>
+<defs><marker id="m" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#994433"/></marker></defs>
+</svg>

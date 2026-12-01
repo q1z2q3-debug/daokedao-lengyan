@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="460" fill="#FCFAF6"/>
+<text x="380" y="48" text-anchor="middle" font-size="24" letter-spacing="6" fill="#25211D">世界相续 · 妄明劳久次第成轮</text>
+<text x="380" y="74" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">性觉必明，妄为明觉；觉明空昧相待成摇，递相为种，世界相续</text>
+
+<g font-size="13" text-anchor="middle">
+<rect x="50" y="140" width="120" height="70" rx="9" fill="#FBF3EE" stroke="#994433" stroke-width="1.8"/>
+<text x="110" y="170" font-size="15" fill="#994433">风轮</text><text x="110" y="194" fill="#7C6D5C">相待成摇</text>
+<rect x="210" y="140" width="120" height="70" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="270" y="170" font-size="15" fill="#994433">金轮</text><text x="270" y="194" fill="#7C6D5C">坚明立碍</text>
+<rect x="370" y="140" width="120" height="70" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="430" y="170" font-size="15" fill="#994433">火光</text><text x="430" y="194" fill="#7C6D5C">风金相摩</text>
+<rect x="530" y="140" width="120" height="70" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="590" y="170" font-size="15" fill="#994433">水轮</text><text x="590" y="194" fill="#7C6D5C">宝明生润</text>
+</g>
+<g stroke="#994433" stroke-width="2" marker-end="url(#w)">
+<line x1="170" y1="175" x2="208" y2="175"/>
+<line x1="330" y1="175" x2="368" y2="175"/>
+<line x1="490" y1="175" x2="528" y2="175"/>
+</g>
+
+<rect x="120" y="260" width="520" height="70" rx="9" fill="#EFE7DB" stroke="#DCD5C8"/>
+<text x="380" y="290" text-anchor="middle" font-size="15">火腾水降交发立坚：湿为巨海，干为洲滩</text>
+<text x="380" y="316" text-anchor="middle" font-size="13" fill="#7C6D5C">水势劣火结为高山，土势劣水抽为草木</text>
+
+<rect x="120" y="368" width="520" height="44" rx="9" fill="#FBF3EE" stroke="#994433" stroke-width="1.8"/>
+<text x="380" y="396" text-anchor="middle" font-size="14">交妄发生，递相为种 → 山河大地次第迁流，终而复始</text>
+<defs><marker id="w" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#994433"/></marker></defs>
+</svg>
