@@ -1,31 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
-<rect width="760" height="500" fill="#FCFAF6"/>
-<text x="380" y="50" text-anchor="middle" font-size="24" letter-spacing="6" fill="#25211D">十八界 · 根尘识三处都无</text>
-<text x="380" y="76" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">六根能取、六尘所取、合生六识了别；相待假立，界无实自体，其性即藏</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 612" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="612" fill="#FCFAF6"/>
+<text x="380" y="48" text-anchor="middle" font-size="24" letter-spacing="6" fill="#25211D">十八界 · 根尘识三处都无</text>
+<text x="380" y="74" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">六根能取、六尘所取、合生六识了别；相待假立，界无实自体，其性即藏</text>
 
 <g font-size="14" text-anchor="middle">
-<text x="150" y="122" font-size="16" fill="#994433">六根（能取）</text>
-<text x="380" y="122" font-size="16" fill="#994433">六尘（所取）</text>
-<text x="610" y="122" font-size="16" fill="#994433">六识（了别）</text>
+<text x="150" y="116" font-size="16" fill="#994433">六根（能取·取境之门）</text>
+<text x="380" y="116" font-size="16" fill="#994433">六尘（所取·外境）</text>
+<text x="610" y="116" font-size="16" fill="#994433">六识（了别）</text>
 
 <g fill="#FBF3EE" stroke="#DCD5C8">
-<rect x="90" y="140" width="120" height="38" rx="8"/><rect x="320" y="140" width="120" height="38" rx="8"/><rect x="550" y="140" width="120" height="38" rx="8"/>
-<rect x="90" y="188" width="120" height="38" rx="8"/><rect x="320" y="188" width="120" height="38" rx="8"/><rect x="550" y="188" width="120" height="38" rx="8"/>
-<rect x="90" y="236" width="120" height="38" rx="8"/><rect x="320" y="236" width="120" height="38" rx="8"/><rect x="550" y="236" width="120" height="38" rx="8"/>
-<rect x="90" y="284" width="120" height="38" rx="8"/><rect x="320" y="284" width="120" height="38" rx="8"/><rect x="550" y="284" width="120" height="38" rx="8"/>
-<rect x="90" y="332" width="120" height="38" rx="8"/><rect x="320" y="332" width="120" height="38" rx="8"/><rect x="550" y="332" width="120" height="38" rx="8"/>
-<rect x="90" y="380" width="120" height="38" rx="8"/><rect x="320" y="380" width="120" height="38" rx="8"/><rect x="550" y="380" width="120" height="38" rx="8"/>
+<rect x="90" y="132" width="120" height="60" rx="8"/><rect x="320" y="132" width="120" height="60" rx="8"/><rect x="550" y="132" width="120" height="60" rx="8"/>
+<rect x="90" y="200" width="120" height="60" rx="8"/><rect x="320" y="200" width="120" height="60" rx="8"/><rect x="550" y="200" width="120" height="60" rx="8"/>
+<rect x="90" y="268" width="120" height="60" rx="8"/><rect x="320" y="268" width="120" height="60" rx="8"/><rect x="550" y="268" width="120" height="60" rx="8"/>
+<rect x="90" y="336" width="120" height="60" rx="8"/><rect x="320" y="336" width="120" height="60" rx="8"/><rect x="550" y="336" width="120" height="60" rx="8"/>
+<rect x="90" y="404" width="120" height="60" rx="8"/><rect x="320" y="404" width="120" height="60" rx="8"/><rect x="550" y="404" width="120" height="60" rx="8"/>
 </g>
+<g fill="#FBF3EE" stroke="#994433" stroke-width="1.6">
+<rect x="90" y="472" width="120" height="60" rx="8"/><rect x="320" y="472" width="120" height="60" rx="8"/><rect x="550" y="472" width="120" height="60" rx="8"/>
+</g>
+
 <g fill="#25211D">
-<text x="150" y="164">眼根</text><text x="380" y="164">色尘</text><text x="610" y="164">眼识</text>
-<text x="150" y="212">耳根</text><text x="380" y="212">声尘</text><text x="610" y="212">耳识</text>
-<text x="150" y="260">鼻根</text><text x="380" y="260">香尘</text><text x="610" y="260">鼻识</text>
-<text x="150" y="308">舌根</text><text x="380" y="308">味尘</text><text x="610" y="308">舌识</text>
-<text x="150" y="356">身根</text><text x="380" y="356">触尘</text><text x="610" y="356">身识</text>
-<text x="150" y="404">意根</text><text x="380" y="404">法尘</text><text x="610" y="404">意识</text>
+<text x="150" y="158">眼根</text><text x="380" y="158">色尘</text><text x="610" y="158">眼识</text>
+<text x="150" y="226">耳根</text><text x="380" y="226">声尘</text><text x="610" y="226">耳识</text>
+<text x="150" y="294">鼻根</text><text x="380" y="294">香尘</text><text x="610" y="294">鼻识</text>
+<text x="150" y="362">舌根</text><text x="380" y="362">味尘</text><text x="610" y="362">舌识</text>
+<text x="150" y="430">身根</text><text x="380" y="430">触尘</text><text x="610" y="430">身识</text>
+<text x="150" y="498">意根</text><text x="380" y="498">法尘</text><text x="610" y="498">意识</text>
+</g>
+<g fill="#7C6D5C" font-size="11.5">
+<text x="150" y="178">见色</text><text x="380" y="178">显色形色</text><text x="610" y="178">了别色</text>
+<text x="150" y="246">闻声</text><text x="380" y="246">音声响</text><text x="610" y="246">了别声</text>
+<text x="150" y="314">嗅香</text><text x="380" y="314">香臭气</text><text x="610" y="314">了别香</text>
+<text x="150" y="382">尝味</text><text x="380" y="382">甘辛味</text><text x="610" y="382">了别味</text>
+<text x="150" y="450">觉触</text><text x="380" y="450">软硬滑</text><text x="610" y="450">了别触</text>
+<text x="150" y="518">知法</text><text x="380" y="518">落谢影事</text><text x="610" y="518">了别法</text>
 </g>
 </g>
 
-<rect x="90" y="440" width="580" height="40" rx="9" fill="#EFE7DB" stroke="#994433" stroke-width="1.8"/>
-<text x="380" y="466" text-anchor="middle" font-size="14">识依根缘尘而起；根、尘、识三处都无，本非因缘、非自然性</text>
+<rect x="60" y="552" width="640" height="46" rx="9" fill="#EFE7DB" stroke="#994433" stroke-width="1.8"/>
+<text x="380" y="572" text-anchor="middle" font-size="13.5">第六意识依意根缘法尘；法尘即前五尘落谢留影，犹为分别影事</text>
+<text x="380" y="590" text-anchor="middle" font-size="12.5" fill="#7C6D5C">心不在内、外、根尘之间，皆妄在十八界中推求；根尘识三处都无，本非因缘、非自然性</text>
 </svg>
