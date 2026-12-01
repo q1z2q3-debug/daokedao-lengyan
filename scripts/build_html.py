@@ -192,7 +192,7 @@ __FAVICON__
     <div class="fsub">《大佛顶首楞严经》通释</div>
     <div class="frule"></div>
     <div class="fname">润　泽　著</div>
-    <div class="fmeta">底本　唐中天竺沙门般剌蜜帝译，房融笔受（CBETA T19n0945）<br>体例　十卷 · 每节六段 · 历代诸说小栏<br>范式　七处征心 · 十番显见 · 奢摩他三摩禅那<br>版本　v0.9.0 · 二〇二六年十二月</div>
+    <div class="fmeta">底本　唐中天竺沙门般剌蜜帝译，房融笔受（CBETA T19n0945）<br>体例　十卷 · 每节六段 · 历代诸说小栏<br>范式　七处征心 · 十番显见 · 奢摩他三摩禅那<br>版本　v1.0.0 · 二〇二六年十二月</div>
     <div class="fseal">楞</div>
   </div>
   <nav class="toc"><h4>目　录</h4><ol>__NAV__</ol></nav>
