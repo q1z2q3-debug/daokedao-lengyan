@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="480" fill="#FCFAF6"/>
+<text x="380" y="50" text-anchor="middle" font-size="24" letter-spacing="6" fill="#25211D">认贼为子 · 前尘影事非真心</text>
+<text x="380" y="76" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">执前尘虚妄相想为真心，认贼为子，失元常受轮转；勘验在离尘有无体</text>
+
+<rect x="60" y="120" width="300" height="230" rx="10" fill="#FBF3EE" stroke="#994433" stroke-width="1.8"/>
+<text x="210" y="152" text-anchor="middle" font-size="17" fill="#994433">认贼为子（误认）</text>
+<text x="210" y="196" text-anchor="middle" font-size="15">前尘虚妄相想 = 贼</text>
+<text x="210" y="226" text-anchor="middle" font-size="14" fill="#7C6D5C">托尘而起，尘过则灭</text>
+<line x1="210" y1="246" x2="210" y2="286" stroke="#994433" stroke-width="2" marker-end="url(#a)"/>
+<text x="210" y="316" text-anchor="middle" font-size="15">被认作真心 = 子</text>
+<text x="210" y="340" text-anchor="middle" font-size="13" fill="#7C6D5C">离尘无体，如龟毛兔角 → 断灭</text>
+
+<rect x="400" y="120" width="300" height="230" rx="10" fill="#FBF3EE" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="550" y="152" text-anchor="middle" font-size="17" fill="#994433">认得本明（勘验）</text>
+<text x="550" y="196" text-anchor="middle" font-size="15">离前尘有分别性</text>
+<text x="550" y="226" text-anchor="middle" font-size="14" fill="#7C6D5C">离尘独存，不随尘灭</text>
+<line x1="550" y1="246" x2="550" y2="286" stroke="#994433" stroke-width="2" marker-end="url(#a)"/>
+<text x="550" y="316" text-anchor="middle" font-size="15">即真汝心（元常）</text>
+<text x="550" y="340" text-anchor="middle" font-size="13" fill="#7C6D5C">唯心所现，法身不断灭</text>
+
+<rect x="60" y="392" width="640" height="56" rx="9" fill="#EFE7DB" stroke="#DCD5C8"/>
+<text x="380" y="426" text-anchor="middle" font-size="15">勘验标尺：离尘有体＝真汝心；离尘无体＝前尘影事</text>
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#994433"/></marker></defs>
+</svg>

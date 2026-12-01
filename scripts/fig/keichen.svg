@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="500" fill="#FCFAF6"/>
+<text x="380" y="50" text-anchor="middle" font-size="24" letter-spacing="6" fill="#25211D">客尘二义 · 不住名客，摇动名尘</text>
+<text x="380" y="76" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">认得主人才知客自不住，识得虚空方见尘自摇动</text>
+
+<!-- 客喻 -->
+<rect x="60" y="118" width="300" height="150" rx="10" fill="#FBF3EE" stroke="#994433" stroke-width="1.8"/>
+<text x="210" y="150" text-anchor="middle" font-size="17" fill="#994433">客（不住）</text>
+<text x="210" y="188" text-anchor="middle" font-size="14">行客投寄旅亭，宿食事毕</text>
+<text x="210" y="214" text-anchor="middle" font-size="14">俶装前途，不遑安住</text>
+<text x="210" y="250" text-anchor="middle" font-size="13" fill="#7C6D5C">烦恼妄念念念来去，是客</text>
+
+<rect x="400" y="118" width="300" height="150" rx="10" fill="#FBF3EE" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="550" y="150" text-anchor="middle" font-size="17" fill="#994433">主人（安住）</text>
+<text x="550" y="188" text-anchor="middle" font-size="14">若实主人，自无攸往</text>
+<text x="550" y="214" text-anchor="middle" font-size="14">本自安住，不离本位</text>
+<text x="550" y="250" text-anchor="middle" font-size="13" fill="#7C6D5C">真性安住，是主人</text>
+
+<!-- 尘喻 -->
+<rect x="60" y="300" width="300" height="150" rx="10" fill="#FBF3EE" stroke="#994433" stroke-width="1.8"/>
+<text x="210" y="332" text-anchor="middle" font-size="17" fill="#994433">尘（摇动）</text>
+<text x="210" y="370" text-anchor="middle" font-size="14">新霁晴光入隙，空中诸有尘相</text>
+<text x="210" y="396" text-anchor="middle" font-size="14">尘质摇动，浮转不定</text>
+<text x="210" y="432" text-anchor="middle" font-size="13" fill="#7C6D5C">尘垢迁动，是尘</text>
+
+<rect x="400" y="300" width="300" height="150" rx="10" fill="#FBF3EE" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="550" y="332" text-anchor="middle" font-size="17" fill="#994433">虚空（澄寂）</text>
+<text x="550" y="370" text-anchor="middle" font-size="14">尘质摇动，虚空寂然</text>
+<text x="550" y="396" text-anchor="middle" font-size="14">澄寂不动，包容诸尘</text>
+<text x="550" y="432" text-anchor="middle" font-size="13" fill="#7C6D5C">真性澄寂，是虚空</text>
+</svg>
