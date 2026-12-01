@@ -178,9 +178,59 @@ def fig_zhuo():
     parts.append('</svg>')
     return "\n".join(parts)
 
+# ---------- 图六：反闻闻自性 · 旋倒闻机 ----------
+def fig_erguan():
+    W, H = 760, 520
+    parts = []
+    parts.append(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" '
+                 f'font-family="{SERIF}" font-size="15" fill="{INK}">')
+    parts.append(f'<rect width="{W}" height="{H}" fill="{PAPER2}"/>')
+    parts.append(f'<text x="380" y="52" text-anchor="middle" font-size="24" letter-spacing="6" fill="{INK}">反闻闻自性 · 旋倒闻机</text>')
+    parts.append(f'<text x="380" y="78" text-anchor="middle" font-size="13" letter-spacing="2" fill="{BROWN}">循声逐尘是顺流，旋倒闻机返闻闻性是逆流</text>')
+    # 上带：顺流 声尘 -> 耳门（灰虚线向外）
+    parts.append(f'<rect x="70" y="108" width="620" height="118" rx="10" fill="#fff" stroke="{LINE}" stroke-width="1.5"/>')
+    parts.append(f'<text x="100" y="140" font-size="15" fill="{BROWN}">顺流 · 循声逐尘</text>')
+    parts.append('<circle cx="180" cy="180" r="34" fill="#fff" stroke="%s" stroke-width="1.5"/>' % LINE)
+    parts.append(f'<text x="180" y="186" text-anchor="middle" font-size="16" fill="{INK2}">声尘</text>')
+    parts.append('<circle cx="580" cy="180" r="34" fill="#fff" stroke="%s" stroke-width="1.5"/>' % LINE)
+    parts.append(f'<text x="580" y="186" text-anchor="middle" font-size="16" fill="{INK2}">耳门</text>')
+    parts.append('<g stroke="%s" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="7 6" fill="none">' % BROWN)
+    parts.append('<line x1="218" y1="180" x2="538" y2="180"/>')
+    parts.append('<line x1="538" y1="180" x2="524" y2="173"/><line x1="538" y1="180" x2="524" y2="187"/>')
+    parts.append('</g>')
+    parts.append(f'<text x="380" y="212" text-anchor="middle" font-size="13.5" fill="{BROWN}">声来则闻、声去则随，逐尘流转</text>')
+    # 下带：反闻 耳门 -> 返照闻性（赭实线回旋向内）
+    parts.append(f'<rect x="70" y="256" width="620" height="118" rx="10" fill="#FBF3EE" stroke="{OCHRE}" stroke-width="2"/>')
+    parts.append(f'<text x="100" y="288" font-size="15" fill="{OCHRE}">逆流 · 反闻闻性</text>')
+    parts.append('<circle cx="180" cy="328" r="34" fill="#fff" stroke="%s" stroke-width="1.5"/>' % LINE)
+    parts.append(f'<text x="180" y="334" text-anchor="middle" font-size="16" fill="{INK2}">耳门</text>')
+    parts.append('<circle cx="580" cy="328" r="38" fill="#FBF3EE" stroke="%s" stroke-width="2"/>' % OCHRE)
+    parts.append(f'<text x="580" y="324" text-anchor="middle" font-size="16" fill="{OCHRE}">闻性</text>')
+    parts.append(f'<text x="580" y="344" text-anchor="middle" font-size="12.5" fill="{BROWN}">不动</text>')
+    # 回旋箭头：从耳门向右再内弯回闻性
+    parts.append('<g stroke="%s" stroke-width="2.4" stroke-linecap="round" fill="none">' % OCHRE)
+    parts.append('<path d="M 218 328 C 320 292, 440 292, 540 322"/>')
+    parts.append('<line x1="540" y1="322" x2="552" y2="330"/><line x1="540" y1="322" x2="548" y2="312"/>')
+    parts.append('</g>')
+    parts.append(f'<text x="380" y="360" text-anchor="middle" font-size="13.5" fill="{OCHRE}">旋倒闻机，不向外逐声，返闻能闻之性</text>')
+    # 底部六重销落
+    steps = ["入流亡所", "闻所闻尽", "尽闻不住", "觉所觉空", "空觉极圆", "空所空灭"]
+    bw = 92
+    x0 = 96; y0 = 418; gap = 8
+    for i, s in enumerate(steps):
+        x = x0 + i * (bw + gap)
+        parts.append(f'<rect x="{x}" y="{y0}" width="{bw}" height="44" rx="8" fill="#fff" stroke="{LINE}" stroke-width="1.5"/>')
+        parts.append(f'<text x="{x+bw/2}" y="{y0+28}" text-anchor="middle" font-size="13.5" fill="{INK2}">{s}</text>')
+        if i < len(steps) - 1:
+            parts.append(f'<text x="{x+bw+gap/2}" y="{y0+29}" text-anchor="middle" font-size="15" fill="{BROWN}">›</text>')
+    parts.append(f'<text x="380" y="496" text-anchor="middle" font-size="14" fill="{OCHRE}">生灭既灭 · 寂灭现前，十方圆明</text>')
+    parts.append('</svg>')
+    return "\n".join(parts)
+
 (OUT / "qixin.svg").write_text(fig_qixin(), encoding="utf-8")
 (OUT / "budong.svg").write_text(fig_budong(), encoding="utf-8")
 (OUT / "huan.svg").write_text(fig_huan(), encoding="utf-8")
 (OUT / "qida.svg").write_text(fig_qida(), encoding="utf-8")
 (OUT / "zhuo.svg").write_text(fig_zhuo(), encoding="utf-8")
+(OUT / "erguan.svg").write_text(fig_erguan(), encoding="utf-8")
 print("ok", list(p.name for p in OUT.glob("*.svg")))

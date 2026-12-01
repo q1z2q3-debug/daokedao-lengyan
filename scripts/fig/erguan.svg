@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="520" fill="#FCFAF6"/>
+<text x="380" y="52" text-anchor="middle" font-size="24" letter-spacing="6" fill="#25211D">反闻闻自性 · 旋倒闻机</text>
+<text x="380" y="78" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">循声逐尘是顺流，旋倒闻机返闻闻性是逆流</text>
+<rect x="70" y="108" width="620" height="118" rx="10" fill="#fff" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="100" y="140" font-size="15" fill="#7C6D5C">顺流 · 循声逐尘</text>
+<circle cx="180" cy="180" r="34" fill="#fff" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="180" y="186" text-anchor="middle" font-size="16" fill="#3B352F">声尘</text>
+<circle cx="580" cy="180" r="34" fill="#fff" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="580" y="186" text-anchor="middle" font-size="16" fill="#3B352F">耳门</text>
+<g stroke="#7C6D5C" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="7 6" fill="none">
+<line x1="218" y1="180" x2="538" y2="180"/>
+<line x1="538" y1="180" x2="524" y2="173"/><line x1="538" y1="180" x2="524" y2="187"/>
+</g>
+<text x="380" y="212" text-anchor="middle" font-size="13.5" fill="#7C6D5C">声来则闻、声去则随，逐尘流转</text>
+<rect x="70" y="256" width="620" height="118" rx="10" fill="#FBF3EE" stroke="#994433" stroke-width="2"/>
+<text x="100" y="288" font-size="15" fill="#994433">逆流 · 反闻闻性</text>
+<circle cx="180" cy="328" r="34" fill="#fff" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="180" y="334" text-anchor="middle" font-size="16" fill="#3B352F">耳门</text>
+<circle cx="580" cy="328" r="38" fill="#FBF3EE" stroke="#994433" stroke-width="2"/>
+<text x="580" y="324" text-anchor="middle" font-size="16" fill="#994433">闻性</text>
+<text x="580" y="344" text-anchor="middle" font-size="12.5" fill="#7C6D5C">不动</text>
+<g stroke="#994433" stroke-width="2.4" stroke-linecap="round" fill="none">
+<path d="M 218 328 C 320 292, 440 292, 540 322"/>
+<line x1="540" y1="322" x2="552" y2="330"/><line x1="540" y1="322" x2="548" y2="312"/>
+</g>
+<text x="380" y="360" text-anchor="middle" font-size="13.5" fill="#994433">旋倒闻机，不向外逐声，返闻能闻之性</text>
+<rect x="96" y="418" width="92" height="44" rx="8" fill="#fff" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="142.0" y="446" text-anchor="middle" font-size="13.5" fill="#3B352F">入流亡所</text>
+<text x="192.0" y="447" text-anchor="middle" font-size="15" fill="#7C6D5C">›</text>
+<rect x="196" y="418" width="92" height="44" rx="8" fill="#fff" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="242.0" y="446" text-anchor="middle" font-size="13.5" fill="#3B352F">闻所闻尽</text>
+<text x="292.0" y="447" text-anchor="middle" font-size="15" fill="#7C6D5C">›</text>
+<rect x="296" y="418" width="92" height="44" rx="8" fill="#fff" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="342.0" y="446" text-anchor="middle" font-size="13.5" fill="#3B352F">尽闻不住</text>
+<text x="392.0" y="447" text-anchor="middle" font-size="15" fill="#7C6D5C">›</text>
+<rect x="396" y="418" width="92" height="44" rx="8" fill="#fff" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="442.0" y="446" text-anchor="middle" font-size="13.5" fill="#3B352F">觉所觉空</text>
+<text x="492.0" y="447" text-anchor="middle" font-size="15" fill="#7C6D5C">›</text>
+<rect x="496" y="418" width="92" height="44" rx="8" fill="#fff" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="542.0" y="446" text-anchor="middle" font-size="13.5" fill="#3B352F">空觉极圆</text>
+<text x="592.0" y="447" text-anchor="middle" font-size="15" fill="#7C6D5C">›</text>
+<rect x="596" y="418" width="92" height="44" rx="8" fill="#fff" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="642.0" y="446" text-anchor="middle" font-size="13.5" fill="#3B352F">空所空灭</text>
+<text x="380" y="496" text-anchor="middle" font-size="14" fill="#994433">生灭既灭 · 寂灭现前，十方圆明</text>
+</svg>
