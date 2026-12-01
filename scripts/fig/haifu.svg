@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="520" fill="#FCFAF6"/>
+<text x="380" y="50" text-anchor="middle" font-size="24" letter-spacing="6" fill="#25211D">大海浮沤 · 因指见月</text>
+<text x="380" y="76" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">弃百千大海独认一浮沤为全潮；以手指月，当因指看月，不可执指为月</text>
+
+<!-- 大海浮沤 -->
+<rect x="60" y="112" width="640" height="180" rx="10" fill="#FBF3EE" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="380" y="144" text-anchor="middle" font-size="17" fill="#994433">大海浮沤：弃海认沤</text>
+<ellipse cx="300" cy="212" rx="180" ry="42" fill="#E7EEF0" stroke="#994433" stroke-width="1.5"/>
+<text x="300" y="218" text-anchor="middle" font-size="15" fill="#3B5560">澄清白千大海（全体真心）</text>
+<circle cx="560" cy="200" r="20" fill="none" stroke="#994433" stroke-width="2"/>
+<circle cx="560" cy="200" r="9" fill="#FBF3EE"/>
+<text x="560" y="246" text-anchor="middle" font-size="13" fill="#7C6D5C">独认一浮沤＝目为全潮</text>
+<text x="380" y="276" text-anchor="middle" font-size="13" fill="#7C6D5C">迷非海变为沤，是弃海认沤；迷中倍人</text>
+
+<!-- 指月 -->
+<rect x="60" y="330" width="640" height="150" rx="10" fill="#FBF3EE" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="380" y="362" text-anchor="middle" font-size="17" fill="#994433">指月：因指看月</text>
+<circle cx="600" cy="412" r="26" fill="#EFE7DB" stroke="#994433" stroke-width="1.5"/>
+<text x="600" y="418" text-anchor="middle" font-size="14">月</text>
+<line x1="180" y1="430" x2="574" y2="416" stroke="#994433" stroke-width="3" stroke-linecap="round"/>
+<text x="200" y="456" font-size="13" fill="#7C6D5C">指（标月方便）</text>
+<text x="380" y="474" text-anchor="middle" font-size="13" fill="#7C6D5C">执指为月，既亡月轮亦亡其指，且不识明暗</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="480" fill="#FCFAF6"/>
+<text x="380" y="50" text-anchor="middle" font-size="24" letter-spacing="6" fill="#25211D">迷头认影 · 衣中如意珠</text>
+<text x="380" y="76" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">狂走无因，歇即菩提，本头不失；衣珠本具，指示非从外得</text>
+
+<rect x="60" y="118" width="300" height="290" rx="10" fill="#FBF3EE" stroke="#994433" stroke-width="1.8"/>
+<text x="210" y="152" text-anchor="middle" font-size="17" fill="#994433">迷头认影</text>
+<circle cx="210" cy="212" r="34" fill="#EFE7DB" stroke="#994433" stroke-width="1.5"/>
+<text x="210" y="218" text-anchor="middle" font-size="13">镜</text>
+<text x="210" y="278" text-anchor="middle" font-size="14">照镜爱镜中头，嗔己头不见</text>
+<text x="210" y="304" text-anchor="middle" font-size="14">以为魑魅，无状狂走</text>
+<text x="210" y="346" text-anchor="middle" font-size="13" fill="#7C6D5C">狂歇头非外得，纵未歇狂亦何遗失</text>
+<text x="210" y="378" text-anchor="middle" font-size="13" fill="#7C6D5C">本头不失，歇即菩提，不从人得</text>
+
+<rect x="400" y="118" width="300" height="290" rx="10" fill="#FBF3EE" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="550" y="152" text-anchor="middle" font-size="17" fill="#994433">衣中如意珠</text>
+<circle cx="550" cy="212" r="20" fill="#EFE7DB" stroke="#994433" stroke-width="1.5"/>
+<text x="550" y="218" text-anchor="middle" font-size="13">珠</text>
+<text x="550" y="278" text-anchor="middle" font-size="14">衣中系珠不自觉，穷露他方</text>
+<text x="550" y="304" text-anchor="middle" font-size="14">乞食驰走，虽实贫穷珠不曾失</text>
+<text x="550" y="346" text-anchor="middle" font-size="13" fill="#7C6D5C">智者指示，所愿从心，致大饶富</text>
+<text x="550" y="378" text-anchor="middle" font-size="13" fill="#7C6D5C">神珠本具，非从外得</text>
+
+<rect x="60" y="436" width="640" height="38" rx="9" fill="#EFE7DB" stroke="#DCD5C8"/>
+<text x="380" y="461" text-anchor="middle" font-size="14">迷无因，悟无得；因缘、自然，俱为戏论</text>
+</svg>

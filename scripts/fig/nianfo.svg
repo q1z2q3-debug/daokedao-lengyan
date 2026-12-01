@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="480" fill="#FCFAF6"/>
+<text x="380" y="50" text-anchor="middle" font-size="24" letter-spacing="6" fill="#25211D">大势至念佛三昧 · 都摄六根，净念相继</text>
+<text x="380" y="76" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">忆佛念佛，如母忆子；都摄六根不随尘转，净念相继得三摩地</text>
+
+<!-- 六根 -->
+<g font-size="14" text-anchor="middle">
+<g><circle cx="130" cy="170" r="30" fill="#FBF3EE" stroke="#DCD5C8" stroke-width="1.5"/><text x="130" y="176">眼</text></g>
+<g><circle cx="130" cy="240" r="30" fill="#FBF3EE" stroke="#DCD5C8" stroke-width="1.5"/><text x="130" y="246">耳</text></g>
+<g><circle cx="130" cy="310" r="30" fill="#FBF3EE" stroke="#DCD5C8" stroke-width="1.5"/><text x="130" y="316">鼻</text></g>
+<g><circle cx="250" cy="170" r="30" fill="#FBF3EE" stroke="#DCD5C8" stroke-width="1.5"/><text x="250" y="176">舌</text></g>
+<g><circle cx="250" cy="240" r="30" fill="#FBF3EE" stroke="#DCD5C8" stroke-width="1.5"/><text x="250" y="246">身</text></g>
+<g><circle cx="250" cy="310" r="30" fill="#FBF3EE" stroke="#DCD5C8" stroke-width="1.5"/><text x="250" y="316">意</text></g>
+</g>
+<text x="190" y="380" text-anchor="middle" font-size="14" fill="#7C6D5C">都摄六根（收摄不随尘转）</text>
+
+<line x1="280" y1="240" x2="350" y2="240" stroke="#994433" stroke-width="2.5" marker-end="url(#n)"/>
+
+<rect x="360" y="190" width="150" height="100" rx="10" fill="#FBF3EE" stroke="#994433" stroke-width="1.8"/>
+<text x="435" y="236" text-anchor="middle" font-size="16">净念相继</text>
+<text x="435" y="266" text-anchor="middle" font-size="13" fill="#7C6D5C">清净念佛之念相续不断</text>
+
+<line x1="512" y1="240" x2="582" y2="240" stroke="#994433" stroke-width="2.5" marker-end="url(#n)"/>
+
+<rect x="590" y="190" width="120" height="100" rx="10" fill="#EFE7DB" stroke="#994433" stroke-width="1.8"/>
+<text x="650" y="232" text-anchor="middle" font-size="16">得三摩地</text>
+<text x="650" y="262" text-anchor="middle" font-size="13" fill="#7C6D5C">念佛三昧第一</text>
+
+<rect x="60" y="410" width="640" height="46" rx="9" fill="#FBF3EE" stroke="#DCD5C8"/>
+<text x="380" y="439" text-anchor="middle" font-size="14">如母忆子，子忆母如母忆时，历生不相违远；忆佛念佛，现前当来必定见佛</text>
+<defs><marker id="n" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#994433"/></marker></defs>
+</svg>
