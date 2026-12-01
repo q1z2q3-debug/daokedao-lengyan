@@ -227,10 +227,61 @@ def fig_erguan():
     parts.append('</svg>')
     return "\n".join(parts)
 
+# ---------- 图七：五阴销尽·理顿事渐 ----------
+def fig_wuyin():
+    W, H = 760, 588
+    parts = []
+    parts.append(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" '
+                 f'font-family="{SERIF}" font-size="15" fill="{INK}">')
+    parts.append(f'<rect width="{W}" height="{H}" fill="{PAPER2}"/>')
+    parts.append(f'<text x="380" y="52" text-anchor="middle" font-size="24" letter-spacing="6" fill="{INK}">五阴销尽 · 理顿事渐</text>')
+    parts.append(f'<text x="380" y="78" text-anchor="middle" font-size="13" letter-spacing="2" fill="{BROWN}">五阴五妄想成；理则顿悟乘悟并消，事非顿除因次第尽</text>')
+    # 五层：色受想行识，由粗实到细密，填充由实到虚
+    layers = [
+        ("色　坚固第一妄想", "心想醋味口中涎生，色身坚固", "#FBF3EE"),
+        ("受　虚明第二妄想", "临高想心令形酸涩，顺益违损", "#F7F0E8"),
+        ("想　融通第三妄想", "寤即想心寐为诸梦，念虑使身", "#F3ECE2"),
+        ("行　幽隐第四妄想", "运运密移甲长发生，念念不停", "#EFE8DC"),
+        ("识　罔象第五妄想", "湛不摇中念念受熏，如急流水", "#EBE3D6"),
+    ]
+    x0, w, h, gap, y0 = 178, 404, 56, 15, 128
+    for i, (name, note, fill) in enumerate(layers):
+        y = y0 + i * (h + gap)
+        parts.append(f'<rect x="{x0}" y="{y}" width="{w}" height="{h}" rx="9" '
+                     f'fill="{fill}" stroke="{LINE}" stroke-width="1.5"/>')
+        parts.append(f'<text x="{x0+20}" y="{y+25}" font-size="16.5" fill="{INK}">{name}</text>')
+        parts.append(f'<text x="{x0+20}" y="{y+45}" font-size="12.5" fill="{BROWN}">{note}</text>')
+        # 右侧序号（销尽由色除起）
+        parts.append(f'<text x="{x0+w-18}" y="{y+34}" text-anchor="end" font-size="15" fill="{OCHRE}">{i+1}</text>')
+    # 右侧向上大箭头：灭从色除·因次第尽（由色先除，逐层销向识尽）
+    ax = 628
+    parts.append(f'<g stroke="{OCHRE}" stroke-width="2.6" stroke-linecap="round" fill="none">')
+    parts.append(f'<line x1="{ax}" y1="{y0+5* (h+gap)-gap}" x2="{ax}" y2="{y0+18}"/>')
+    parts.append(f'<line x1="{ax}" y1="{y0+18}" x2="{ax-9}" y2="{y0+32}"/>')
+    parts.append(f'<line x1="{ax}" y1="{y0+18}" x2="{ax+9}" y2="{y0+32}"/>')
+    parts.append('</g>')
+    parts.append(f'<text x="{ax+16}" y="{y0+150}" font-size="13.5" fill="{OCHRE}">灭从色除</text>')
+    parts.append(f'<text x="{ax+16}" y="{y0+170}" font-size="13.5" fill="{OCHRE}">因次第尽</text>')
+    # 左侧：生因识有（顺生，由色积到识）
+    parts.append(f'<text x="120" y="{y0+150}" text-anchor="middle" font-size="13.5" fill="{BROWN}">生因识有</text>')
+    parts.append(f'<text x="120" y="{y0+170}" text-anchor="middle" font-size="13.5" fill="{BROWN}">由色积识</text>')
+    # 左下：理则顿悟
+    parts.append(f'<rect x="178" y="496" width="196" height="58" rx="9" fill="#FBF3EE" stroke="{OCHRE}" stroke-width="2"/>')
+    parts.append(f'<text x="276" y="522" text-anchor="middle" font-size="16" fill="{OCHRE}">理则顿悟 · 乘悟并消</text>')
+    parts.append(f'<text x="276" y="544" text-anchor="middle" font-size="12.5" fill="{BROWN}">见地一时明，妄元无因</text>')
+    # 右下：事非顿除
+    parts.append(f'<rect x="386" y="496" width="196" height="58" rx="9" fill="#fff" stroke="{LINE}" stroke-width="1.5"/>')
+    parts.append(f'<text x="484" y="522" text-anchor="middle" font-size="16" fill="{INK2}">事非顿除 · 因次第尽</text>')
+    parts.append(f'<text x="484" y="544" text-anchor="middle" font-size="12.5" fill="{BROWN}">习气渐除，非一悟了事</text>')
+    parts.append(f'<text x="380" y="580" text-anchor="middle" font-size="13.5" fill="{BROWN}">本觉妙明本自圆净，迷则妄生，悟则除妄，圆满菩提归无所得</text>')
+    parts.append('</svg>')
+    return "\n".join(parts)
+
 (OUT / "qixin.svg").write_text(fig_qixin(), encoding="utf-8")
 (OUT / "budong.svg").write_text(fig_budong(), encoding="utf-8")
 (OUT / "huan.svg").write_text(fig_huan(), encoding="utf-8")
 (OUT / "qida.svg").write_text(fig_qida(), encoding="utf-8")
 (OUT / "zhuo.svg").write_text(fig_zhuo(), encoding="utf-8")
 (OUT / "erguan.svg").write_text(fig_erguan(), encoding="utf-8")
+(OUT / "wuyin.svg").write_text(fig_wuyin(), encoding="utf-8")
 print("ok", list(p.name for p in OUT.glob("*.svg")))
