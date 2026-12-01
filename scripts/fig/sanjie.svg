@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 580" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif" font-size="15" fill="#25211D">
+<rect width="760" height="580" fill="#FCFAF6"/>
+<text x="380" y="50" text-anchor="middle" font-size="24" letter-spacing="6" fill="#25211D">三界总览 · 欲界 · 色界 · 无色界</text>
+<text x="380" y="76" text-anchor="middle" font-size="13" letter-spacing="2" fill="#7C6D5C">三界皆有漏世间，非究竟涅槃；天福尽还堕，须悟妙圆明心</text>
+
+<g font-size="14">
+<rect x="90" y="112" width="580" height="118" rx="10" fill="#FBF3EE" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="120" y="150" font-size="17" fill="#994433">无色界</text>
+<text x="120" y="178" fill="#7C6D5C">四空天 · 无业果色</text>
+<text x="330" y="158" text-anchor="middle">空处 · 识处 · 无所有处 · 非想非非想处</text>
+<text x="330" y="196" text-anchor="middle" font-size="12" fill="#7C6D5C">唯留微细识，穷空不尽空理，八万大劫后仍堕落</text>
+
+<rect x="90" y="262" width="580" height="118" rx="10" fill="#FBF3EE" stroke="#DCD5C8" stroke-width="1.5"/>
+<text x="120" y="300" font-size="17" fill="#994433">色界</text>
+<text x="120" y="328" fill="#7C6D5C">四禅十八天 · 未尽形累</text>
+<text x="330" y="308" text-anchor="middle">初禅 · 二禅 · 三禅 · 四禅（五不还天）</text>
+<text x="330" y="346" text-anchor="middle" font-size="12" fill="#7C6D5C">世间定，伏粗漏苦乐，非真三摩地（见图十四）</text>
+
+<rect x="90" y="412" width="580" height="118" rx="10" fill="#EFE7DB" stroke="#994433" stroke-width="1.8"/>
+<text x="120" y="450" font-size="17" fill="#994433">欲界</text>
+<text x="120" y="478" fill="#7C6D5C">六天 · 心迹尚交</text>
+<text x="330" y="458" text-anchor="middle">四天王 · 忉利 · 须焰摩 · 兜率陀 · 乐变化 · 他化自在</text>
+<text x="330" y="496" text-anchor="middle" font-size="12" fill="#7C6D5C">下接六道升沉（天·人·修罗·畜生·饿鬼·地狱，见图十五）</text>
+</g>
+
+<rect x="90" y="548" width="580" height="24" rx="8" fill="none" stroke="none"/>
+<text x="380" y="566" text-anchor="middle" font-size="13" fill="#7C6D5C">三界七趣，皆昏沉有为想，如空花元无所有</text>
+</svg>
